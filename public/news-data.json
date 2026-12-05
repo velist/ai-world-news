@@ -1,9 +1,57 @@
 {
   "success": true,
-  "timestamp": "2026-12-04T13:33:30Z",
+  "timestamp": "2026-12-05T07:10:53Z",
   "total": 20,
   "source": "multi-api-grok-cleaned",
   "data": [
+    {
+      "id": "news_1796454545085_ce5f4e35",
+      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "summary": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "content": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-05T11:09:13.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1796454546247_cd0c8bb2",
+      "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "summary": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "content": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-05T11:00:00.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1796454554299_056bd616",
+      "title": "B站推出 AI 开源先锋计划，将为开发者账号提供快捷官方认证通道",
+      "summary": "IT之家 12 月 5 日消息，B站宣布推出 AI 开源先锋计划，号称“面向 AI 开发者与 AI 研究员提供亿级流量与生态资源专项扶持”，加入计划的开发者在B站发布视频或图文，均有机会进入优先推荐池，瓜分亿级流量。",
+      "content": "IT之家 12 月 5 日消息，B站宣布推出 AI 开源先锋计划，号称“面向 AI 开发者与 AI 研究员提供亿级流量与生态资源专项扶持”，加入计划的开发者在B站发布视频或图文，均有机会进入优先推荐池，瓜分亿级流量。 此外，B站将为开发者开启快捷认证通道，帮其快速获得“AI 工程师”或“AI 研究员”官方认证，建立个人品牌影响力。围绕技术解读、项目展示、产品体验等场景，开发者有机会通过B站对接顶尖高校、头部 AI 企业等项目合作资源。 B站表示，近年来，越来越多开发者涌入平台，分享开源项目、AI 工具实测、行业观察与编程教学等内容。数据显示，过去一年，B站 AI 开发者数量同比增长 87%，投稿量同比增长近 100%，相关内容日均播放量突破 1700 万。大批 GitHub 万星开发者活跃在B站，其中多位开发者的项目曾登上 GitHub 全球趋势榜榜首。 B站表示，随着 AI 开源先锋计划正式上线，平台将面向更多 AI 开发者、研究员与创业团队开放入驻通道，持续助力一线开源技术的传播与生态成长。",
+      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/53659695-836b-4a28-9de5-903da5d7430d.jpg",
+      "source": "IT之家",
+      "publishedAt": "2026-12-05T06:42:59.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.ithome.com/1/037/401.htm",
+      "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1796454540705_a74dcebf",
+      "title": "“AI教母”李飞飞再泼冷水：只靠大语言模型，永远造不出真正的机器人",
+      "summary": "“AI教母”李飞飞再泼冷水：只靠大语言模型，永远造不出真正的机器人",
+      "content": "大语言模型只是起点，空间智能才是通往物理世界的钥匙",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-05T03:06:48.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.tmtpost.com/8229365.html",
+      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
     {
       "id": "news_1796391099869_59f2abd8",
       "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
@@ -15,54 +63,6 @@
       "category": "国外AI",
       "originalUrl": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
       "aiInsight": "从技术发展角度看，国际AI巨头的技术突破引领着全球AI发展方向。从行业影响来看，这将影响全球AI产业格局和技术标准制定。未来趋势方面，未来国际AI竞争将更加激烈，技术创新速度将持续加快。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1796391101021_48e8c3b0",
-      "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
-      "summary": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
-      "content": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-04T17:21:24.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1796391102090_015e277b",
-      "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
-      "summary": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
-      "content": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-04T16:16:12.000Z",
-      "category": "国内AI",
-      "originalUrl": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，中国科技巨头在AI领域的布局体现了技术自主创新的重要性。从行业影响来看，这将推动中国AI产业的快速发展和国际竞争力提升。未来趋势方面，未来中国AI企业将在全球AI生态系统中发挥更重要作用。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1796391102934_7ae305ba",
-      "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
-      "summary": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
-      "content": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-04T15:17:03.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/sv3K1cqbPgtwBoPfdAyL?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1796391103773_9bcfa2b4",
-      "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
-      "summary": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
-      "content": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-04T13:00:00.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
       "id": "news_1796391109181_9195ef91",
@@ -77,18 +77,6 @@
       "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1796391104623_b650fc14",
-      "title": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
-      "summary": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
-      "content": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-04T12:00:00.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.infoq.cn/article/keBc1W1jA3yC3lf48Zt2?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
       "id": "news_1796391104869_16ffbcac",
       "title": "re:Invent 2026 世界开发者说 EP 03 | 海外技术专家看中国 AI：他们关注什么，又有哪些疑问？",
       "summary": "re:Invent 2026 世界开发者说 EP 03 | 海外技术专家看中国 AI：他们关注什么，又有哪些疑问？",
@@ -96,21 +84,45 @@
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
       "source": "InfoQ中文",
       "publishedAt": "2026-12-04T10:20:15.000Z",
-      "category": "科技新闻",
+      "category": "国外AI",
       "originalUrl": "https://www.infoq.cn/video/iiYfFUQGbbC5XI5LEa2x?utm_source=rss&utm_medium=article",
       "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1796391105492_ef4a98e6",
-      "title": "StartLux-Decision 背后的后训练工程：RSI 实践｜AICon北京",
-      "summary": "StartLux-Decision 背后的后训练工程：RSI 实践｜AICon北京",
-      "content": "StartLux-Decision 背后的后训练工程：RSI 实践｜AICon北京",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-04T10:00:00.000Z",
+      "id": "news_1796453577082_0",
+      "title": "OpenAI faces climate-related complaint",
+      "summary": "Environmental law nonprofit ClientEarth filed a complaint against OpenAI with the United Nations Human Rights Council, claiming the artificial intelli...",
+      "content": "Environmental law nonprofit ClientEarth filed a complaint against OpenAI with the United Nations Human Rights Council, claiming the artificial intelligence company's failure to curb its climate footprint is contributing to \"severe\" rights effects.\nTh... [2625 chars]",
+      "imageUrl": "https://wehco.media.clients.ellingtoncms.com/static-4/teaser_images/www.arkansasonline.com_default.jpg",
+      "source": "Arkansas Online",
+      "publishedAt": "2026-12-04T07:48:00.000Z",
       "category": "国外AI",
-      "originalUrl": "https://www.infoq.cn/article/k3hGq2X5wUd0hSqpXJIR?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+      "originalUrl": "https://www.arkansasonline.com/news/2026/dec/04/openai-faces-climate-related-complaint/",
+      "aiInsight": ""
+    },
+    {
+      "id": "news_1796453577641_1",
+      "title": "DUT STUDENTS REPRESENT UNIVERSITY ON PRESIDENTIAL AI LEARNING VISIT TO THE UNITED STATES",
+      "summary": "Two students from the Durban University of Technology (DUT) were selected to join the prestigious Presidential Artificial Intelligence (AI) Student Co...",
+      "content": "Two students from the Durban University of Technology (DUT) were selected to join the prestigious Presidential Artificial Intelligence (AI) Student Cohort, which accompanied the President of South Africa on an AI Learning Visit to the United States o... [6381 chars]",
+      "imageUrl": "https://www.europesays.com/wp-content/uploads/2026/12/1796364733.jpeg",
+      "source": "EUROPE SAYS",
+      "publishedAt": "2026-12-04T06:12:11.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.europesays.com/3420045/",
+      "aiInsight": ""
+    },
+    {
+      "id": "news_1796453577067_2",
+      "title": "OpenAI Revenue Stalling? WSJ Report Revives AI Fears",
+      "summary": "Information in Investor’s Business Daily is for informational and educational purposes only and should not be construed as an offer, recommendation, s...",
+      "content": "Information in Investor’s Business Daily is for informational and educational purposes only and should not be construed as an offer, recommendation, solicitation, or rating to buy or sell securities. The information has been obtained from sources we ... [1013 chars]",
+      "imageUrl": "https://www.investors.com/wp-content/uploads/2023/11/Stock-SamAltman-openai-01-shutt.jpg",
+      "source": "Investor's Business Daily",
+      "publishedAt": "2026-12-04T03:01:46.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.investors.com/news/technology/openai-revenue-stalling-wsj-report-revives-ai-fears/",
+      "aiInsight": ""
     },
     {
       "id": "news_1796309198847_bb0c917e",
@@ -125,7 +137,7 @@
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1796390066104_1",
+      "id": "news_1796453577475_4",
       "title": "Tech companies back US call to upgrade encryption systems as cybersecurity fears mount",
       "summary": "Major U.S. tech companies including OpenAI, Anthropic and Google issued a rare joint statement backing a government call to upgrade encryption standar...",
       "content": "Major U.S. tech companies including OpenAI, Anthropic and Google issued a rare joint statement backing a government call to upgrade encryption standards as advances in artificial intelligence pose new threats to digital security.\nThe warning comes af... [5478 chars]",
@@ -149,10 +161,10 @@
       "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1796390066092_2",
+      "id": "news_1796453577493_5",
       "title": "Big Tech sounds alarm over AI threat to encryption, urges immediate shift to post",
       "summary": "Eight of the world’s biggest technology companies issued an extraordinary joint warning late Wednesday, urging organizations to accelerate their trans...",
-      "content": "Eight of the world’s biggest technology companies issued an extraordinary joint warning late Wednesday, urging organizations to accelerate their transition to quantum-resistant encryption amid growing concerns that advances in artificial intelligence... [5106 chars]",
+      "content": "Eight of the world’s biggest technology companies issued an extraordinary joint warning late Wednesday, urging organizations to accelerate their transition to quantum-resistant encryption amid growing concerns that advances in artificial intelligence... [6288 chars]",
       "imageUrl": "https://techstartups.com/wp-content/uploads/2026/12/OpenAI-Google-Microsoft-and-other-tech-giants-sound-alarm-over-AI-threat-to-encryption-960x602.jpg",
       "source": "TechStartups.com",
       "publishedAt": "2026-12-03T14:09:42.000Z",
@@ -231,18 +243,6 @@
       "category": "国内AI",
       "originalUrl": "https://www.tmtpost.com/8225051.html",
       "aiInsight": "从技术发展角度看，中国科技巨头在AI领域的布局体现了技术自主创新的重要性。从行业影响来看，这将推动中国AI产业的快速发展和国际竞争力提升。未来趋势方面，未来中国AI企业将在全球AI生态系统中发挥更重要作用。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1796390065624_4",
-      "title": "OpenAI’s AI agent can shop, research and build websites for you",
-      "summary": "OpenAI is making its always-on artificial intelligence agent, Dots, available to more ChatGPT users in an attempt to claim a bigger part of the fast-g...",
-      "content": "OpenAI is making its always-on artificial intelligence agent, Dots, available to more ChatGPT users in an attempt to claim a bigger part of the fast-growing market for proactive, AI-powered digital assistants.\nThe company said Wednesday that it is ro... [2412 chars]",
-      "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/fdd247b/2147483647/strip/true/crop/3803x1997+0+269/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fe8%2Feb%2F9bcc748d4076b691e87694866eec%2Fopenai-95475.jpg",
-      "source": "Los Angeles Times",
-      "publishedAt": "2026-12-02T18:17:36.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.latimes.com/business/story/2026-12-02/openais-ai-agent-can-shop-research-build-websites-for-you",
-      "aiInsight": ""
     }
   ]
 }
