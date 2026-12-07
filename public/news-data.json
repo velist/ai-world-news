@@ -1,9 +1,165 @@
 {
   "success": true,
-  "timestamp": "2026-12-06T20:25:41Z",
-  "total": 21,
+  "timestamp": "2026-12-07T07:28:44Z",
+  "total": 28,
   "source": "multi-api-grok-cleaned",
   "data": [
+    {
+      "id": "news_1796628416183_5c604395",
+      "title": "印度码农神话破灭？AI逼停20年“免学费包分配”软件学院：他们找不到工作了",
+      "summary": "印度码农神话破灭？AI逼停20年“免学费包分配”软件学院：他们找不到工作了",
+      "content": "印度码农神话破灭？AI逼停20年“免学费包分配”软件学院：他们找不到工作了",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-07T15:21:31.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/LmMG95V1p5ucrUUhJ5xi?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1796628417152_dbf63fa9",
+      "title": "给智能体换模型，不如让更强的 AI 来找错？微软让 AI 提修改建议，人来决定能否上线",
+      "summary": "给智能体换模型，不如让更强的 AI 来找错？微软让 AI 提修改建议，人来决定能否上线",
+      "content": "给智能体换模型，不如让更强的 AI 来找错？微软让 AI 提修改建议，人来决定能否上线",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-07T15:00:00.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.infoq.cn/article/6yQc86C4VHFyKslcfzOg?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1796628418128_e56e8820",
+      "title": "那个狂了一辈子的美国天才黑客，向 AI 认输后，转头把梁文锋夸上了天",
+      "summary": "那个狂了一辈子的美国天才黑客，向 AI 认输后，转头把梁文锋夸上了天",
+      "content": "那个狂了一辈子的美国天才黑客，向 AI 认输后，转头把梁文锋夸上了天",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-07T12:11:32.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/TZV3OCtBHI9eDjk65GY0?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1796628418954_e97c759a",
+      "title": "AI 修 CI、AI 批 PR：开发者担心测试被悄悄削弱",
+      "summary": "AI 修 CI、AI 批 PR：开发者担心测试被悄悄削弱",
+      "content": "AI 修 CI、AI 批 PR：开发者担心测试被悄悄削弱",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-07T12:00:00.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/JvTsTTauhx5oWuehW0fQ?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1796628419726_7840d3e9",
+      "title": "用 AI 重写 Kafka 核心客户端，Confluent 踩坑三个月中间被迫推倒重来：单元测试全过、性能却崩了",
+      "summary": "用 AI 重写 Kafka 核心客户端，Confluent 踩坑三个月中间被迫推倒重来：单元测试全过、性能却崩了...",
+      "content": "用 AI 重写 Kafka 核心客户端，Confluent 踩坑三个月中间被迫推倒重来：单元测试全过、性能却崩了",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-07T11:53:25.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/Ju0WeLBphhs1rFGmVscB?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1796628419952_7a70f6fc",
+      "title": "企业自建 AI 应用开发平台，有哪些绕不开的工程问题？",
+      "summary": "企业自建 AI 应用开发平台，有哪些绕不开的工程问题？",
+      "content": "企业自建 AI 应用开发平台，有哪些绕不开的工程问题？",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-07T11:52:08.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.infoq.cn/video/Evrd1AiElIereBNsSaNu?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1796628420729_2329b9f9",
+      "title": "让合成语音摆脱“AI 味”，讯飞 TTS 进化到哪一步了",
+      "summary": "让合成语音摆脱“AI 味”，讯飞 TTS 进化到哪一步了",
+      "content": "让合成语音摆脱“AI 味”，讯飞 TTS 进化到哪一步了",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-07T11:33:50.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/GiFVJYtamrq1oowvsNA1?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1796628423715_1b3349ff",
+      "title": "MiniMax 创始人闫俊杰：M4 模型内部自评 50 分，强化学习算力占比将提升至 50%",
+      "summary": "IT之家 12 月 7 日消息，12 月 6 日，2026 MiniMax 伙伴日在上海举办，MiniMax 创始人闫俊杰发表题为「Dare to Dream, Build in the Open」的主旨分享，会上介绍了 M4 语言模型与 H3 视频模型的最新进展。",
+      "content": "IT之家 12 月 7 日消息，12 月 6 日，2026 MiniMax 伙伴日在上海举办，MiniMax 创始人闫俊杰发表题为「Dare to Dream, Build in the Open」的主旨分享，会上介绍了 M4 语言模型与 H3 视频模型的最新进展。 据“MiniMax 稀宇科技”公众号公布的分享全文，闫俊杰表示，M4 是“现在国内最好的模型”，但在内部看来“可能只做到了 50 分”，原因在于它“只是在模型进步的一个小的起点之上”。 据其介绍，M4 的底座规模为 2.7T，预训练在两个月前基本完成，此后两个月用于强化学习，其间训练了二十几个专家模型，再通过一套机制整合到一起。目前强化学习系统只花费了整体算力的 20%，下一版计划把这一比例推高到 50%。 为降低对 HBM 的依赖，MiniMax 自研了稀疏注意力机制 MSA2。闫俊杰称，一个长 Agent 任务只有约千分之二的数据真正需要计算，对应约 500 倍效率提升；团队还把 KV 计算放进 SSD，配套系统命名为 MFlashKV，他称“这应该是全世界第一次”。 过去两个月，团队以万卡级算力同时训练三四十个模型或实验，实时读写达到几十 T 量级。闫俊杰表示，这套强化学习系统的吞吐相比两个月前提升了 5 倍；在国产算力上，M4 的推理吞吐约为国内其他同量级模型在最先进芯片上的 2-3 倍。 据闫俊杰介绍，H3 是过去四个月全球下载量最大的开源模型，过去两个月被下载 2 亿次，平均每秒 26 次，由此延伸出接近两千个不同的模型，超过 100 个高校和实验室以该模型为基础开展研究。 IT之家注意到，在模型关系上，闫俊杰认为可以把 DiT 视作语言模型的 Realizer：语言模型像一个“宇宙”，DiT 则是人“漫步”其中的可视化工具。据此他判断，生成能力会随理解能力提升而增强，生成“一定可以变得实时可交互”，“可能在几个月之后就会发生”。 组织层面，闫俊杰称真正的 Founder Mode 不是创始人一个人的 Mode，而是“整个公司一起优化单一的目标”；公司同时调整了组织形式，让专业人士从只迭代数据转为参与迭代模型。",
+      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/345ecb4f-b698-4ff4-a305-7e1f05c65cf2.jpg",
+      "source": "IT之家",
+      "publishedAt": "2026-12-07T07:03:27.000Z",
+      "category": "国内AI",
+      "originalUrl": "https://www.ithome.com/1/038/002.htm",
+      "aiInsight": "从技术发展角度看，AI芯片技术的发展直接影响着AI计算能力和效率的提升。从行业影响来看，这将加速AI在数据中心、边缘计算和消费电子领域的部署。未来趋势方面，未来AI芯片将更加注重能效比和专用化设计。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1796628423727_5b29a311",
+      "title": "OpenAI CEO 奥尔特曼：小团队搭配大量 AI 智能体，预示未来经济形态",
+      "summary": "IT之家 12 月 7 日消息，萨姆 · 奥尔特曼（Sam Altman）表示，一些小型团队正在采用全新运作模式，可能会颠覆我们对企业组建方式的固有认知。",
+      "content": "IT之家 12 月 7 日消息，萨姆 · 奥尔特曼（Sam Altman）表示，一些小型团队正在采用全新运作模式，可能会颠覆我们对企业组建方式的固有认知。 在当地时间周一播出的安德森 · 霍洛维茨基金（a16z）播客节目中，这位 OpenAI 首席执行官提到，深度使用人工智能的初创企业 —— 例如仅有三名创始人，却配备大规模智能体集群的公司，能够为我们窥见未来经济形态提供参考。 奥尔特曼对 a16z 联合创始人本 · 霍洛维茨（Ben Horowitz）与埃里克 · 托伦伯格（Erik Torenberg）说道：“就在一年前，就算是对 AI 最为推崇的初创企业，也还达不到这个状态，而现在已经有一部分企业真正做到了。” 奥尔特曼称，大规模 AI 智能体以高度去中心化的方式协同攻克同一个问题，为人工智能的规模化发展开辟了新思路。他表示：“我们可以攻克难度高得多的问题，同时也能够为单一问题投入巨量算力。” AI 智能体还可以规避一部分会给团队协作带来麻烦的人类人际问题。 “你可以组建一万个相互协同的智能体共同开展工作，它们能够完成一万个人在没有领导者统筹的情况下几乎无法想象的协作任务。”奥尔特曼说。 “不存在自我情绪的干扰，能够完全理性地放弃现有想法，转而去拥抱更有前景的新思路，也没有著作荣誉感的桎梏，一切只为解决问题。”他说道。 奥尔特曼还提到，无论是刚刚起步的企业，还是已经深度落地 AI 的公司，各行各业对人工智能的应用规模都将会持续扩张。 “我认为，面对这些大模型能够实现的可能性，我们的雄心和想象力还远远不够。”他说。 人工智能在商业领域的地位不断提升，已经开始影响企业招聘决策。 今年 9 月，OpenAI 首席财务官萨拉 · 弗里亚尔（Sarah Friar）表示，公司内部使用自研工具之后，财务部门所需的人力已经有所缩减。借助 AI 模型开展信用核查，单次核查成本从 200 美元（IT之家注：现汇率约合 1,335 元人民币）降至约 17 美分（现汇率约合 1.1 元人民币）。 弗里亚尔表示：“AI 实际上让人们可以更多从事需要独立思考判断的前沿工作。重复性事务交由模型完成，坦白讲，模型处理这类工作不仅规模更大，准确率往往也更高。” Anthropic 在 11 月发布的一项调研显示，受访的 58 家合作企业中，有三分之二表示受人工智能影响，招聘规模有所收缩；五家企业称不愿使用 AI 的员工遭到淘汰，还有两家表示 AI 自动化已经彻底取消部分岗位，造成人员失业。 部分企业创始人已经依靠 AI 维持小规模团队运营。AMP 联合创始人蕾切尔 · 伍兹（Rachel Woods）11 月接受 Business Insider 采访时表示，如果没有 AI 系统，他们这家 8 人规模的公司，人员编制大约需要扩充一倍。",
+      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/2/8ad2304d-c61b-4004-9483-e1a55ca43342.png?x-bce-process=image/format,f_auto",
+      "source": "IT之家",
+      "publishedAt": "2026-12-07T06:49:56.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.ithome.com/1/037/997.htm",
+      "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1796628424091_c8391c54",
+      "title": "张朝阳谈 AI 短剧：就是电子榨菜，看多了也有点烦",
+      "summary": "IT之家 12 月 7 日消息，据界面新闻今日报道，在 2026 搜狐视频关注流国风盛典上，搜狐创始人、董事局主席兼首席执行官张朝阳接受采访时谈及了 AI 短剧对真人影视剧的冲击。",
+      "content": "IT之家 12 月 7 日消息，据界面新闻今日报道，在 2026 搜狐视频关注流国风盛典上，搜狐创始人、董事局主席兼首席执行官张朝阳接受采访时谈及了 AI 短剧对真人影视剧的冲击。 他表示，AI 短剧火爆和参与的人数有关系，AI 降低了制作门槛，平台可以从十几万人里面选出有创意、有故事的剧，几十万人里的聪明人肯定比几百人里的聪明人要多。 张朝阳表示，AI 短剧制作是更大范围的市场选择，特别能够抓住人的爽点。“就是多巴胺、电子榨菜，看多了也有点烦。” IT之家注意到，2026 搜狐视频关注流国风盛典于 12 月 6 日在北京举办。张朝阳谈及 AI 大模型时表示，从算法战胜国际象棋、围棋，到 2022 年后大模型能力的突破，AI 已在数学、物理等自然科学研究中展现出重要价值，让科研效率大幅度提升，但大模型的算力投入、能耗和数据中心建设成本较高，商业回报仍需要时间证明。 面对 AI 图片、AI 视频等生成式内容进入平台的趋势，张朝阳表示，关注流对表达形式保持开放。用户可以使用文字、图片、实拍视频或 AI 生成视频进行创作，但最重要的前提仍是账号背后的“真人”。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "IT之家",
+      "publishedAt": "2026-12-07T06:47:23.000Z",
+      "category": "国内AI",
+      "originalUrl": "https://www.ithome.com/1/037/996.htm",
+      "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1796628424103_ce56eb08",
+      "title": "阿里云灵骏真武 M890 超节点新增中卫可用区，单集群可达 10 万卡规模",
+      "summary": "IT之家 12 月 7 日消息，阿里云今日宣布，阿里云灵骏真武 M890 超节点实例新增中卫可用区，采用平头哥自研 GPU 真武 M890，单集群可达 10 万卡规模，即日起企业可在云上直接调用。",
+      "content": "IT之家 12 月 7 日消息，阿里云今日宣布，阿里云灵骏真武 M890 超节点实例新增中卫可用区，采用平头哥自研 GPU 真武 M890，单集群可达 10 万卡规模，即日起企业可在云上直接调用。 IT之家获悉，这是该实例继今年 8 月在乌兰察布首发后，开服的第二个可用区，进一步扩大阿里云自研 AI 算力的服务规模。 官方表示，灵骏真武 M890 超节点实例可支撑数万亿参数大模型的高效推理，目前全球仅少数公司具备这一能力。这一超节点可以通过平头哥自研 Switch 芯片，将 64 张真武 M890 连成一个计算单元，单实例显存 9TB，单实例内互联带宽达到 51.2TB/s。中卫可用区的全新实例还同步搭载了平头哥自研 RDMA 智能网卡磐脉 920，进一步提升网络性能。 同时，面向模型训推、具身智能、AIGC 等场景，用户可通过灵骏超节点和人工智能平台 PAI 选择不同算力规格，覆盖从中小规模模型训练推理，到万亿参数 MoE 模型 PD 分离、专家并行推理的需求。 此外，阿里云还提供了丰富的部署工具，覆盖模型权重、算子和并行策略，配合 vLLM、SGLang 等推理引擎和统一的平头哥 T-Head SAIL 软件栈，用户可以在模型发布后快速完成环境搭建、权重加载、并行配置和性能调优。 相关阅读： 《国内首个成功运行超 2 万亿参数大模型的超节点，阿里云灵骏真武 M890 超节点实例上线》",
+      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/ff1f9c74-ad6a-457f-9912-02054eb42047.jpg?x-bce-process=image/format,f_auto",
+      "source": "IT之家",
+      "publishedAt": "2026-12-07T06:32:31.000Z",
+      "category": "国内AI",
+      "originalUrl": "https://www.ithome.com/1/037/966.htm",
+      "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1796628411392_2c987d3f",
+      "title": "新一代机器人走进了果园",
+      "summary": "新一代机器人走进了果园",
+      "content": "未来，果园里或许不只会出现一批新机器，还会出现一批专门经营机器人作业的新农机手。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-07T05:16:12.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.tmtpost.com/8231053.html",
+      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1796628412748_35d7c71a",
+      "title": "AI办公：当人人都能交出80分的成果，80分就不再值钱了",
+      "summary": "AI办公：当人人都能交出80分的成果，80分就不再值钱了",
+      "content": "人类投入数以千亿计的美元建设AI基础设施，理应有一个比制造更多PPT更宏大的目标。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-07T05:00:53.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.tmtpost.com/8230891.html",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
     {
       "id": "news_1796588627778_a62e9ddb",
       "title": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
@@ -53,6 +209,42 @@
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
+      "id": "news_1796628421905_3aeae36e",
+      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+      "summary": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+      "content": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-06T10:00:00.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1796628422493_fca575b9",
+      "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+      "summary": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+      "content": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-06T10:00:00.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1796627479033_0",
+      "title": "AI models from Anthropic, OpenAI find weaknesses in online encryption",
+      "summary": "(AP) - Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex math problems used ...",
+      "content": "(AP) - Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex math problems used to encrypt information online.\nThe companies discovered the vulnerabilities “in recent months” while... [2852 chars]",
+      "imageUrl": "https://gray-wistv-prod.gtv-cdn.com/resizer/v2/3OHBH2TRKJEP7K5P542AXSVXZU.jpg?auth=b670e288f6daaa8323a074d52b7474fedb705bf5b15edc7ad44ece45b9a96fc3&width=1200&height=600&smart=true",
+      "source": "WIS10",
+      "publishedAt": "2026-12-06T09:05:03.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.wistv.com/2026/12/06/ai-firms-reveal-what-prompted-nsa-warning-about-cybersecurity-upgrades/",
+      "aiInsight": ""
+    },
+    {
       "id": "news_1796539303303_ccc33ecf",
       "title": "MiniMax 闫俊杰：M4 重回前沿是因为意识到“我们首先是一家大模型公司”",
       "summary": "IT之家 12 月 6 日消息，MiniMax 今日举办 2026 伙伴日活动。 据界面新闻报道，MiniMax 创始人兼 CEO 闫俊杰在现场表示，近期发布的 M4 可能是目前“国内最好的模型”。",
@@ -65,7 +257,7 @@
       "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1796587600524_0",
+      "id": "news_1796627478368_1",
       "title": "Prosecutors Urge AI Companies to Add Safeguards Against Gun Violence",
       "summary": "A group of prosecutors has urged artificial intelligence (AI) companies to add safeguards that prevent users from committing gun violence [1].\nThe gro...",
       "content": "A group of prosecutors has urged artificial intelligence (AI) companies to add safeguards that prevent users from committing gun violence [1].\nThe group, Prosecutors Against Gun Violence, sent letters to OpenAI, Google, Anthropic and other companies,... [9792 chars]",
@@ -89,7 +281,7 @@
       "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1796587599949_1",
+      "id": "news_1796627477979_2",
       "title": "Anthropic and OpenAI models found weaknesses in ways data is protected online",
       "summary": "Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex math problems used to encr...",
       "content": "Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex math problems used to encrypt information online.\nAnthropic begins trading in the biggest IPO on record despite the many fears... [2937 chars]",
@@ -101,7 +293,7 @@
       "aiInsight": ""
     },
     {
-      "id": "news_1796587599927_2",
+      "id": "news_1796627478388_3",
       "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
       "summary": "Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex math problems used to encr...",
       "content": "Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex math problems used to encrypt information online.\nUnreleased artificial intelligence models from Anthropic and OpenAI have sep... [3019 chars]",
@@ -146,114 +338,6 @@
       "publishedAt": "2026-12-05T08:16:45.000Z",
       "category": "国内AI",
       "originalUrl": "https://www.tmtpost.com/8229788.html",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1796454554299_056bd616",
-      "title": "B站推出 AI 开源先锋计划，将为开发者账号提供快捷官方认证通道",
-      "summary": "IT之家 12 月 5 日消息，B站宣布推出 AI 开源先锋计划，号称“面向 AI 开发者与 AI 研究员提供亿级流量与生态资源专项扶持”，加入计划的开发者在B站发布视频或图文，均有机会进入优先推荐池，瓜分亿级流量。",
-      "content": "IT之家 12 月 5 日消息，B站宣布推出 AI 开源先锋计划，号称“面向 AI 开发者与 AI 研究员提供亿级流量与生态资源专项扶持”，加入计划的开发者在B站发布视频或图文，均有机会进入优先推荐池，瓜分亿级流量。 此外，B站将为开发者开启快捷认证通道，帮其快速获得“AI 工程师”或“AI 研究员”官方认证，建立个人品牌影响力。围绕技术解读、项目展示、产品体验等场景，开发者有机会通过B站对接顶尖高校、头部 AI 企业等项目合作资源。 B站表示，近年来，越来越多开发者涌入平台，分享开源项目、AI 工具实测、行业观察与编程教学等内容。数据显示，过去一年，B站 AI 开发者数量同比增长 87%，投稿量同比增长近 100%，相关内容日均播放量突破 1700 万。大批 GitHub 万星开发者活跃在B站，其中多位开发者的项目曾登上 GitHub 全球趋势榜榜首。 B站表示，随着 AI 开源先锋计划正式上线，平台将面向更多 AI 开发者、研究员与创业团队开放入驻通道，持续助力一线开源技术的传播与生态成长。",
-      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/53659695-836b-4a28-9de5-903da5d7430d.jpg",
-      "source": "IT之家",
-      "publishedAt": "2026-12-05T06:42:59.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.ithome.com/1/037/401.htm",
-      "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1796454540705_a74dcebf",
-      "title": "“AI教母”李飞飞再泼冷水：只靠大语言模型，永远造不出真正的机器人",
-      "summary": "“AI教母”李飞飞再泼冷水：只靠大语言模型，永远造不出真正的机器人",
-      "content": "大语言模型只是起点，空间智能才是通往物理世界的钥匙",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-05T03:06:48.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8229365.html",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1796587600437_4",
-      "title": "California expands AI access statewide through new agreement with OpenAI",
-      "summary": "California is expanding its use of artificial intelligence across state and local governments through a new agreement with OpenAI, giving public agenc...",
-      "content": "California is expanding its use of artificial intelligence across state and local governments through a new agreement with OpenAI, giving public agencies discounted access to ChatGPT and other tools to help build custom AI applications for government... [3121 chars]",
-      "imageUrl": "https://www.europesays.com/wp-content/uploads/2026/12/sophiafox.jpg",
-      "source": "EUROPE SAYS",
-      "publishedAt": "2026-12-04T22:12:06.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.europesays.com/3421581/",
-      "aiInsight": ""
-    },
-    {
-      "id": "news_1796588638926_59f2abd8",
-      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
-      "summary": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘...",
-      "content": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-04T18:11:03.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，国际AI巨头的技术突破引领着全球AI发展方向。从行业影响来看，这将影响全球AI产业格局和技术标准制定。未来趋势方面，未来国际AI竞争将更加激烈，技术创新速度将持续加快。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1796588639887_48e8c3b0",
-      "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
-      "summary": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
-      "content": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-04T17:21:24.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1796588640596_015e277b",
-      "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
-      "summary": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
-      "content": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-04T16:16:12.000Z",
-      "category": "国内AI",
-      "originalUrl": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，中国科技巨头在AI领域的布局体现了技术自主创新的重要性。从行业影响来看，这将推动中国AI产业的快速发展和国际竞争力提升。未来趋势方面，未来中国AI企业将在全球AI生态系统中发挥更重要作用。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1796588641298_7ae305ba",
-      "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
-      "summary": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
-      "content": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-04T15:17:03.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/sv3K1cqbPgtwBoPfdAyL?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1796588641987_9bcfa2b4",
-      "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
-      "summary": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
-      "content": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-04T13:00:00.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1796588642704_b650fc14",
-      "title": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
-      "summary": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
-      "content": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-04T12:00:00.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.infoq.cn/article/keBc1W1jA3yC3lf48Zt2?utm_source=rss&utm_medium=article",
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     }
   ]
