@@ -1,43 +1,103 @@
 {
   "success": true,
-  "timestamp": "2026-12-12T05:32:46Z",
-  "total": 18,
+  "timestamp": "2026-12-13T04:08:13Z",
+  "total": 14,
   "source": "multi-api-grok-cleaned",
   "data": [
     {
-      "id": "news_1797053459972_771c0f2d",
-      "title": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
-      "summary": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
-      "content": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+      "id": "news_1797134790550_a50b024f",
+      "title": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
+      "summary": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
+      "content": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
       "source": "InfoQ中文",
-      "publishedAt": "2026-12-12T12:00:00.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797053461159_f644ac2f",
-      "title": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
-      "summary": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
-      "content": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-12T11:00:00.000Z",
+      "publishedAt": "2026-12-13T12:00:00.000Z",
       "category": "国外AI",
-      "originalUrl": "https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C?utm_source=rss&utm_medium=article",
+      "originalUrl": "https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr?utm_source=rss&utm_medium=article",
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1797053462091_9ccf8246",
-      "title": "面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
-      "summary": "面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
-      "content": "面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
+      "id": "news_1797134791560_547dcb6d",
+      "title": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
+      "summary": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
+      "content": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
       "source": "InfoQ中文",
-      "publishedAt": "2026-12-12T10:00:00.000Z",
+      "publishedAt": "2026-12-13T11:00:00.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797134792622_9ad5e63b",
+      "title": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
+      "summary": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
+      "content": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-13T10:00:00.000Z",
       "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/5175ki1D34fEiKI2DBkY?utm_source=rss&utm_medium=article",
+      "originalUrl": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797134793397_52ffbd3c",
+      "title": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
+      "summary": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库...",
+      "content": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-13T10:00:00.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797134804743_1d234031",
+      "title": "DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作",
+      "summary": "IT之家 12 月 13 日现场消息，昨日，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，在北京中关村国际创新中心成功举办。大会现场，华为副总裁、计算产品线总裁张熙伟发表致辞。",
+      "content": "IT之家 12 月 13 日现场消息，昨日，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，在北京中关村国际创新中心成功举办。大会现场，华为副总裁、计算产品线总裁张熙伟发表致辞。 IT之家在大会现场了解到，除了 DeepSeek 外，其他大模型厂商也在围绕算子、推理、训练适配及超节点等层面与昇腾开展合作。 目前，MiniMax M4 联合昇腾创新 MSA2 及 MFlashKV 技术，通过芯模协同和算子深度优化实现单 Token 需要的 KV 容量下降 4 倍；模型 K3.1 Pro 已在昇腾超节点上完成 0Day 推理适配；中电信 Xing4.1-Preview 千亿参数 MoE 大模型深度亲和昇腾超节点进行设计，后续将联合华为继续围绕更大规模超节点集群、更大体量参数和更高性能模型结构联合研发。 另外，昇腾与联盟机构，开放原子国际开源基金会、中国信息通信研究院、全球计算联盟及中国信息协会算力网专委会，以及模型厂商、研究机构、行业客户、主流开源社区、高校等，发起开源软件生态共建倡议。 MiniMax、科大讯飞、中国联通、中国移动、中国电信等参与了倡议发起仪式。倡议包括推进算子、框架、模型分层原生，支持主流模型昇腾原生训练，依托 SIG 与技术委员会机制共定技术路标与版本节奏，共享行业方案与最佳实践等。 据IT之家昨日报道，张熙伟表示，昇腾将加速原生创新，进一步提升软件生态易用性，围绕融合算子、并行加速、系统稳定性等方面持续构筑能力，支撑下一代 10T 级模型预训练。 同时，昇腾全面拥抱 Triton、PyTorch、vLLM、SGLang、verl 等三方开源社区，原生共建支撑开发者自主创新，并面向未来 Agentic AI、Physical AI、自动驾驶等前沿领域持续投入。 此外，昇腾将持续投入生态算力基础设施建设，提供数十万张开发板、数万卡的社区算力资源，打造开发者成长与能力进阶体系。",
+      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/9005d85b-d60e-4fb6-9a1d-405ef49344ac.jpg",
+      "source": "IT之家",
+      "publishedAt": "2026-12-13T02:53:45.000Z",
+      "category": "国内AI",
+      "originalUrl": "https://www.ithome.com/1/041/108.htm",
+      "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797134785689_9f9fa320",
+      "title": "被丈母娘疯抢的AI从业者，为什么开始不受大厂待见了？",
+      "summary": "被丈母娘疯抢的AI从业者，为什么开始不受大厂待见了？",
+      "content": "一个被相亲市场放大的误会",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-13T02:48:20.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.tmtpost.com/8238373.html",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797134787147_2c1a4701",
+      "title": "AI没有攻破公钥密码，后量子迁移却提前了",
+      "summary": "AI没有攻破公钥密码，后量子迁移却提前了",
+      "content": "AI摸到密码学的地基。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-13T02:31:50.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.tmtpost.com/8238095.html",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797134794169_22d12b98",
+      "title": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+      "summary": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+      "content": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-12T15:00:00.000Z",
+      "category": "国内AI",
+      "originalUrl": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&utm_medium=article",
       "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
@@ -89,30 +149,6 @@
       "aiInsight": "从技术发展角度看，中国科技巨头在AI领域的布局体现了技术自主创新的重要性。从行业影响来看，这将推动中国AI产业的快速发展和国际竞争力提升。未来趋势方面，未来中国AI企业将在全球AI生态系统中发挥更重要作用。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1797053463014_e0f24b7b",
-      "title": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
-      "summary": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
-      "content": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-11T15:48:39.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797053463950_4a2905a8",
-      "title": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
-      "summary": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
-      "content": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-11T15:37:16.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
       "id": "news_1797053464868_947b84c2",
       "title": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
       "summary": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京...",
@@ -125,30 +161,6 @@
       "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1797053465592_d569e047",
-      "title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
-      "summary": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
-      "content": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-11T14:00:00.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797053466249_41e1522f",
-      "title": "让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
-      "summary": "让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
-      "content": "让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-11T13:36:15.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.infoq.cn/article/VMW1G42rGAsSGtdYRTVc?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
       "id": "news_1796967297872_dfe840bb",
       "title": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
       "summary": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
@@ -159,66 +171,6 @@
       "category": "科技新闻",
       "originalUrl": "https://www.infoq.cn/article/2ZMMMXa3cjke0K7SVW5P?utm_source=rss&utm_medium=article",
       "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1796967305858_40b64ef7",
-      "title": "MiniMax 内部模型 MIM 开启小范围内测，向受信任的机构、企业和研究人员开放",
-      "summary": "IT之家 12 月 11 日消息，MiniMax 今日表示，在研发 MiniMax M4 的过程中，发现模型在一些前沿研究里面出现了超出内部预期的能力，比如之前披露的密码学相关研究。",
-      "content": "IT之家 12 月 11 日消息，MiniMax 今日表示，在研发 MiniMax M4 的过程中，发现模型在一些前沿研究里面出现了超出内部预期的能力，比如之前披露的密码学相关研究。 官方称希望用务实、负责任的方式发展 AI： 当模型的前沿能力超出我们自己理解的时候，我们必须做好分析和防护；但同时，这些先进的能力不应该被简单地封存，应该交给专业的科研机构，帮助他们做有意义的前沿研究。 为此，MiniMax 采取分级发布策略： 在公开的 M4 正式版中，限制了部分前沿能力，从源头防止技术被滥用； 在内部模型（MiniMax Internal Model，简称 MIM）中，保留了部分领域最前沿能力。从今天起，MIM 向受信任的机构、企业和研究人员开放小范围内测。内测期间，官方将持续迭代模型并完善防护措施。 IT之家附申请方式： 国内企业申请：https://platform.minimax.cn/activity/MIM_Companies_Institutions 国内个人申请：https://platform.minimax.cn/activity/MIM_Individual",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "IT之家",
-      "publishedAt": "2026-12-11T03:51:25.000Z",
-      "category": "国内AI",
-      "originalUrl": "https://www.ithome.com/1/040/361.htm",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1796967279370_ab21d097",
-      "title": "投身于AI基建的青年Founder们，正试图解决AI“算不动”和“不敢算”难题",
-      "summary": "投身于AI基建的青年Founder们，正试图解决AI“算不动”和“不敢算”难题",
-      "content": "这是他们交出第一张答卷的真正内容：做的不是模型，而是让模型被用起来的那层底座。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-11T03:35:00.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8236819.html",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1796967285649_793c5506",
-      "title": "AI能替人写作业，但不能取代他们思考的能力丨2026 T-EDGE",
-      "summary": "AI能替人写作业，但不能取代他们思考的能力丨2026 T-EDGE",
-      "content": "AI到底改变了教育的什么？",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-11T03:34:08.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8236707.html",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1796967289369_31cfb5a2",
-      "title": "知识复利：AI 时代，企业如何持续变强",
-      "summary": "知识复利：AI 时代，企业如何持续变强",
-      "content": "企业AI建设需要回答一个比效率更长远的问题：今天的工作，是否扩大了明天的能力边界？",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-11T02:39:58.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8233844.html",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1796967292894_5db7866a",
-      "title": "CFO与CIO跨界对谈，从AI投入到价值回报，企业差什么？ | 2026 T-EDGE",
-      "summary": "智能大迁移——企业价值重构，CFO与CIO结合研发、制造和服务场景的实践，讨论了AI回报如何衡量、试点如何复制，以及组织如何随之调整。",
-      "content": "智能大迁移——企业价值重构，CFO与CIO结合研发、制造和服务场景的实践，讨论了AI回报如何衡量、试点如何复制，以及组织如何随之调整。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-11T01:57:38.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8234442.html",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     }
   ]
 }
