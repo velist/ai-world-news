@@ -1,20 +1,116 @@
 {
   "success": true,
-  "timestamp": "2026-12-17T05:15:37Z",
+  "timestamp": "2026-12-17T17:49:54Z",
   "total": 30,
   "source": "multi-api-grok-cleaned",
   "data": [
     {
-      "id": "news_1797484429780_3d569f92",
-      "title": "继 OpenAI 之后，Google 也押注决策型 AI 模型",
-      "summary": "继 OpenAI 之后，Google 也押注决策型 AI 模型",
-      "content": "继 OpenAI 之后，Google 也押注决策型 AI 模型",
+      "id": "news_1797529690005_ba435a56",
+      "title": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
+      "summary": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
+      "content": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
       "source": "InfoQ中文",
-      "publishedAt": "2026-12-17T13:00:00.000Z",
+      "publishedAt": "2026-12-17T23:48:09.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797529691156_af1be1a6",
+      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+      "summary": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+      "content": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-17T23:39:47.000Z",
       "category": "国外AI",
-      "originalUrl": "https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，国际AI巨头的技术突破引领着全球AI发展方向。从行业影响来看，这将影响全球AI产业格局和技术标准制定。未来趋势方面，未来国际AI竞争将更加激烈，技术创新速度将持续加快。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+      "originalUrl": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797529692098_ea190ebf",
+      "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+      "summary": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+      "content": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-17T20:23:18.000Z",
+      "category": "国内AI",
+      "originalUrl": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797529693086_e3efec8f",
+      "title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+      "summary": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+      "content": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-17T20:16:22.000Z",
+      "category": "国内AI",
+      "originalUrl": "https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797529694009_90575d87",
+      "title": "从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase",
+      "summary": "从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase",
+      "content": "从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-17T17:23:17.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.infoq.cn/article/x0Vl4gjL1QQvfMmsVVD3?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797529694694_56c3fe3d",
+      "title": "Agent 落地企业，火山引擎给出一揽子开箱即用方案",
+      "summary": "Agent 落地企业，火山引擎给出一揽子开箱即用方案",
+      "content": "Agent 落地企业，火山引擎给出一揽子开箱即用方案",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-17T17:08:28.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.infoq.cn/article/QGgUps2xT411uZzx7NtF?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797529697937_3fb733ff",
+      "title": "曝鸿海子公司近百颗英伟达 B200 芯片失窃，涉事员工已被羁押",
+      "summary": "IT之家 12 月 17 日消息，据《日经亚洲》今日报道，鸿海集团旗下 AI 服务器制造商工业富联子公司鸿佰科技解雇了数名涉嫌参与英伟达 B200 芯片盗窃事件的员工，涉案芯片数量达到近百颗。",
+      "content": "IT之家 12 月 17 日消息，据《日经亚洲》今日报道，鸿海集团旗下 AI 服务器制造商工业富联子公司鸿佰科技解雇了数名涉嫌参与英伟达 B200 芯片盗窃事件的员工，涉案芯片数量达到近百颗。 鸿海表示，鸿佰科技在发现货运数据存在异常、并观察到包括生产线员工在内的多名员工行为可疑后，启动内部调查并报警处理。 鸿海发言人表示，公司发现异常后主动向警方报案，并全力配合调查，同时加强内部管理及安全管控机制。由于案件已经进入司法程序，公司暂不便透露更多细节，但强调目前整体营运正常，未受事件影响。 中国台湾《中央社》报道称，鸿佰科技新竹湖口厂疑有近百片英伟达芯片失窃，涉案人员可能至少有 10 名主管及员工。初步估计涉案金额超过 2,000 万新台币（IT之家注：现汇率约合 404.8 万元人民币）。 《联合报》进一步报道称，失窃芯片可能并非完整成品，而是生产线上的 GPU 半成品。警方于 11 月中旬接获报案后展开调查，目前已有 12 人遭羁押禁见，另有人员仍在追查。不过，芯片的具体型号、数量及最终流向仍有待检方进一步确认。 新竹地方检察署表示，本案由检察官指挥新竹县警方及调查部门积极侦办，其他细节因涉及侦查不公开，暂不对外说明。",
+      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/4a07e386-d46c-4ad2-a62a-707c7c9ab197.jpg",
+      "source": "IT之家",
+      "publishedAt": "2026-12-17T15:55:19.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.ithome.com/1/043/784.htm",
+      "aiInsight": "从技术发展角度看，AI芯片技术的发展直接影响着AI计算能力和效率的提升。从行业影响来看，这将加速AI在数据中心、边缘计算和消费电子领域的部署。未来趋势方面，未来AI芯片将更加注重能效比和专用化设计。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797529697994_6a08b093",
+      "title": "AI 伪造“张家界大峡谷玻璃桥坍塌”案宣判，被告获刑八个月",
+      "summary": "IT之家 12 月 17 日消息，据央视今日报道，湖南张家界市慈利县人民法院对利用 AI 造谣“张家界大峡谷玻璃桥坍塌”一案宣判。被告人马某某犯编造、故意传播虚假信息罪，被判处有期徒刑八个月。 2026 年 4 月 26 日，一则“湖南张家界大峡谷玻璃桥垮塌”短视频在某视频平台发布后引发关注。",
+      "content": "IT之家 12 月 17 日消息，据央视今日报道，湖南张家界市慈利县人民法院对利用 AI 造谣“张家界大峡谷玻璃桥坍塌”一案宣判。被告人马某某犯编造、故意传播虚假信息罪，被判处有期徒刑八个月。 2026 年 4 月 26 日，一则“湖南张家界大峡谷玻璃桥垮塌”短视频在某视频平台发布后引发关注。视频显示，登桥平台与玻璃桥面衔接处断裂，大量游客四处奔跑避险，数名游客从桥面坠落。 这段 13 秒视频带有坍塌声和尖叫声，配文“没事就别总想着出去玩了，还是家里安全”，并添加张家界相关话题词。视频播放量达 701.9 万次，获点赞 1.6 万、转发 1.2 万。 经公安机关现场核查，张家界大峡谷玻璃桥未出现任何安全坍塌事故，视频系马某某利用 AI 技术编造。公安机关随后联系各大短视频平台下架管控相关视频。 法院审理认为，马某某利用 AI 技术编造虚假险情并在信息网络上传播，严重扰乱社会秩序，其行为已构成编造、故意传播虚假信息罪，公诉机关指控成立。 IT之家注：编造、故意传播虚假信息罪，指编造虚假的险情、疫情、灾情、警情，在信息网络或者其他媒体上传播，严重扰乱社会秩序的行为。 法院同时认定，马某某如实供述自己的罪行，且自愿认罪认罚，依法可以从轻处罚。依照刑法第二百九十一条之一第二款、第六十七条第三款等规定，作出上述判决。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "IT之家",
+      "publishedAt": "2026-12-17T15:08:34.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.ithome.com/1/043/776.htm",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797529683576_394243a5",
+      "title": "Physical Intelligence Fuels the Satellite Internet Boom, But Security Risks Remain",
+      "summary": "Over the next 5–10 years, as the low-altitude economy’s market size grows from RMB 1.5 trillion to RMB 3.5 trillion, what will determine whether this ...",
+      "content": "Over the next 5–10 years, as the low-altitude economy’s market size grows from RMB 1.5 trillion to RMB 3.5 trillion, what will determine whether this network is truly usable won’t be the number of satellites, but the ability to operate it safely and reliably.",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-17T12:49:08.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.tmtpost.com/8245002.html",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
       "id": "news_1797484430031_22646929",
@@ -24,7 +120,7 @@
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
       "source": "InfoQ中文",
       "publishedAt": "2026-12-17T12:39:44.000Z",
-      "category": "科技新闻",
+      "category": "国外AI",
       "originalUrl": "https://www.infoq.cn/video/aAfj7EudEXOOPKdR3RTp?utm_source=rss&utm_medium=article",
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
@@ -53,30 +149,6 @@
       "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1797484433378_0aa800eb",
-      "title": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
-      "summary": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
-      "content": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-17T10:36:04.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797484434296_01446e69",
-      "title": "OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
-      "summary": "OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
-      "content": "OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-17T10:26:06.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，国际AI巨头的技术突破引领着全球AI发展方向。从行业影响来看，这将影响全球AI产业格局和技术标准制定。未来趋势方面，未来国际AI竞争将更加激烈，技术创新速度将持续加快。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
       "id": "news_1797484435166_4aa93bd5",
       "title": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
       "summary": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案...",
@@ -89,28 +161,16 @@
       "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1797484436067_1e5b734e",
-      "title": "AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则",
-      "summary": "AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则",
-      "content": "AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则",
+      "id": "news_1797529685859_5d02d0f0",
+      "title": "月薪13.5万！AI科学家微信被抢疯了",
+      "summary": "月薪13.5万！AI科学家微信被抢疯了",
+      "content": "年薪天花板，每年多一个“0”。",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-17T10:00:00.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797484436689_2f784926",
-      "title": "TGR：腾讯新一代生成式推荐系统探索｜AICon北京",
-      "summary": "TGR：腾讯新一代生成式推荐系统探索｜AICon北京",
-      "content": "TGR：腾讯新一代生成式推荐系统探索｜AICon北京",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-17T10:00:00.000Z",
-      "category": "国内AI",
-      "originalUrl": "https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，中国科技巨头在AI领域的布局体现了技术自主创新的重要性。从行业影响来看，这将推动中国AI产业的快速发展和国际竞争力提升。未来趋势方面，未来中国AI企业将在全球AI生态系统中发挥更重要作用。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+      "source": "钛媒体",
+      "publishedAt": "2026-12-17T09:40:30.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.tmtpost.com/8244507.html",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
       "id": "news_1797484424651_41ddb0ab",
@@ -173,7 +233,19 @@
       "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1797484415257_0",
+      "id": "news_1797529672316_0",
+      "title": "Sam Altman Discussing ‘Common Limits’ on AI With US Lawmakers",
+      "summary": "News National business Sam Altman Discussing ‘Common Limits’ on AI With US Lawmakers Dec. 16, 2026 Updated Wed., Dec. 16, 2026 at 6:33 p.m. Add Spokes...",
+      "content": "Bloomberg\nOpenAI CEO Sam Altman told Bloomberg Government he is meeting with lawmakers in the House and Senate Tuesday to discuss the need for “common limits and safety standards” on artificial intelligence, including potentially creating a new feder... [1346 chars]",
+      "imageUrl": "https://thumb.spokesman.com/vVgvYYoxSTqCs3UQTGGx65bqAtY=/2400x1260/smart/filters:format(jpeg):fill(white)/media.spokesman.com/graphics/2020/08/sr_placeholder.png",
+      "source": "Spokane Spokesman-Review",
+      "publishedAt": "2026-12-16T21:47:00.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.spokesman.com/stories/2026/dec/16/sam-altman-discussing-common-limits-on-ai-with-us-/",
+      "aiInsight": ""
+    },
+    {
+      "id": "news_1797529672190_1",
       "title": "AI companies sued by 4 states over ‘ultrahazardous activity’",
       "summary": "Nebraska's Dani Busboom Kelly, Bergen Reilly and Andi Jackson after NCAA Regional Final loss\nNebraska's Dani Busboom Kelly, Bergen Reilly and Andi Jac...",
       "content": "Nebraska's Dani Busboom Kelly, Bergen Reilly and Andi Jackson after NCAA Regional Final loss\nNebraska's Dani Busboom Kelly, Bergen Reilly and Andi Jackson speak after falling to Penn State in Lincoln's NCAA Regional Final.\nPenn State's Katie Schumach... [611 chars]",
@@ -197,7 +269,7 @@
       "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1797484414714_1",
+      "id": "news_1797529672194_2",
       "title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety",
       "summary": "A bipartisan group of four state attorneys general sued major U.S. and Chinese artificial intelligence companies on Wednesday, seeking to halt develop...",
       "content": "A bipartisan group of four state attorneys general sued major U.S. and Chinese artificial intelligence companies on Wednesday, seeking to halt development of \"high-risk\" AI models until they're verified as safe.\nThe lawsuit, filed in U.S. District Co... [2898 chars]",
@@ -209,7 +281,7 @@
       "aiInsight": ""
     },
     {
-      "id": "news_1797484415182_2",
+      "id": "news_1797529672818_3",
       "title": "OpenAI, Anthropic, Meta, Google, SpaceX and others sued by four U.S. states over AI safety risks",
       "summary": "Four U.S. states are taking some of the world’s biggest artificial intelligence companies to court, seeking to halt the training and release of new hi...",
       "content": "Four U.S. states are taking some of the world’s biggest artificial intelligence companies to court, seeking to halt the training and release of new high-risk AI models until independent experts can verify their safety. The lawsuit marks one of the mo... [4036 chars]",
@@ -257,18 +329,6 @@
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1797484439306_79de43f8",
-      "title": "OpenAI 推出 AI 驱动的性能工厂，保障 ChatGPT 高速稳定运行",
-      "summary": "OpenAI 推出 AI 驱动的性能工厂，保障 ChatGPT 高速稳定运行",
-      "content": "OpenAI 推出 AI 驱动的性能工厂，保障 ChatGPT 高速稳定运行",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-16T13:00:00.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.infoq.cn/article/5TAfKk3ND09KmIfJD7uf?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，ChatGPT技术的发展展示了大语言模型在自然语言理解和生成方面的突破性进展。从行业影响来看，这将推动AI在内容创作、客户服务、教育等多个行业的广泛应用。未来趋势方面，未来ChatGPT类产品将更加智能化，能够处理更复杂的多模态任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
       "id": "news_1797454501716_993dc699",
       "title": "四个月干到行业第一，豆包工作没有什么魔法",
       "summary": "没有什么一夜改写行业的奇迹，不过是别人还在PPT里画Agent的终局，豆包工作先弯下腰，替打工人和老板把眼前最烦人的活干了。",
@@ -293,76 +353,16 @@
       "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1797484414684_3",
+      "id": "news_1797529672565_4",
       "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-      "summary": "Mira Murati has had a bumpy year. It started with some of her cofounders abandoning the startup they built with her, Thinking Machines, to go back to ...",
-      "content": "Mira Murati has had a bumpy year. It started with some of her cofounders abandoning the startup they built with her, Thinking Machines, to go back to their former employer, OpenAI. And now it’s ending with the release of Artificial, a movie about Ope... [13674 chars]",
+      "summary": "Mira Murati has had a bumpy year. It started with some of her cofounders leaving the startup they built with her, Thinking Machines, and going back to...",
+      "content": "Mira Murati has had a bumpy year. It started with some of her cofounders leaving the startup they built with her, Thinking Machines, and going back to their former employer, OpenAI. And now it’s ending with the release of Artificial, a movie about Op... [13840 chars]",
       "imageUrl": "https://media.wired.com/photos/6b21d7ad870c429530d98523/191:100/w_1280,c_limit/WATT_MiraMurati_2537.jpg",
       "source": "WIRED",
       "publishedAt": "2026-12-16T11:00:00.000Z",
       "category": "国外AI",
       "originalUrl": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
       "aiInsight": ""
-    },
-    {
-      "id": "news_1797454506858_fda4de93",
-      "title": "梁文锋憋了两个月，用1214重新划定DeepSeek关键点",
-      "summary": "梁文锋憋了两个月，用1214重新划定DeepSeek关键点",
-      "content": "DeepSeek V5可能马上就来了。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-16T09:55:16.000Z",
-      "category": "国内AI",
-      "originalUrl": "https://www.tmtpost.com/8241887.html",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797454507413_c84f41d3",
-      "title": "阿里AI“新贵”陈宇森，担负什么重任？",
-      "summary": "阿里AI“新贵”陈宇森，担负什么重任？",
-      "content": "更大的权利，意味着更大的压力。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-16T09:54:39.000Z",
-      "category": "国内AI",
-      "originalUrl": "https://www.tmtpost.com/8243085.html",
-      "aiInsight": "从技术发展角度看，中国科技巨头在AI领域的布局体现了技术自主创新的重要性。从行业影响来看，这将推动中国AI产业的快速发展和国际竞争力提升。未来趋势方面，未来中国AI企业将在全球AI生态系统中发挥更重要作用。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797399872573_1ae38fe0",
-      "title": "AI“再现”李连杰武打场面：字节跳动发布 Seedance 2.6，号称能力覆盖最全面、表现最均衡新一代 SOTA 视频生成模型",
-      "summary": "IT之家 12 月 16 日消息，在今天的 2026 火山引擎原动力大会上，字节跳动火山引擎正式推出 Seedance 2.6 模型。",
-      "content": "IT之家 12 月 16 日消息，在今天的 2026 火山引擎原动力大会上，字节跳动火山引擎正式推出 Seedance 2.6 模型。 根据介绍，新版本在多模态任务、基础稳定性、专业视频质量、创意发挥四大方向都迎来了升级：强化参考、编辑、延长任务能力，改善运动稳定性、指令遵循、内容一致性，提升剪辑、调度、特效成片效果。 火山引擎总裁谭待介绍，Seedance 2.6 将提供旗舰版和 Flash 版两个版本，API 将于近期上线。该模型是目前能力覆盖最全面、表现最均衡的新一代 SOTA 视频生成模型。 目前，Seedance 已落地广告、制造、影视，用户破 4000 万，同步合作 Adobe、Canva 等，还牵手吕克 · 贝松、李连杰等参与 IP 创作。 火山引擎最后透露，Seedance 3.0 即将上线（IT之家注：提示“Coming soon”）。",
-      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/cfb82f45-f5a8-453c-930b-f7a149020d5b.png",
-      "source": "IT之家",
-      "publishedAt": "2026-12-16T05:15:40.000Z",
-      "category": "国内AI",
-      "originalUrl": "https://www.ithome.com/1/042/676.htm",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797399872671_278d0fb7",
-      "title": "字节跳动发布豆包世界模型 Seed-World 1.0 Preview，支持单图构建可交互场景",
-      "summary": "IT之家 12 月 16 日消息，字节跳动于今日（2026 年 12 月 16 日）在火山引擎原动力大会上正式发布了豆包世界模型 Seed-World 1.0 Preview，这是字节世界模型的首次官方亮相，目前仍为预览版本，定位为“构建可交互、可探索的世界”的世界模型。",
-      "content": "IT之家 12 月 16 日消息，字节跳动于今日（2026 年 12 月 16 日）在火山引擎原动力大会上正式发布了豆包世界模型 Seed-World 1.0 Preview，这是字节世界模型的首次官方亮相，目前仍为预览版本，定位为“构建可交互、可探索的世界”的世界模型。 IT之家注意到，官方介绍其可实现世界的设计与搭建、自由的交互与控制、高仿真的世界表现，并且世界可以长时间保持。据新浪科技报道，该模型支持以单张图片构建可交互场景，用户可用键鼠移动、以对话指令或拖拽方式改变场景，并在长时间交互中保持空间结构与主体特征一致。 该模型目前处于邀测阶段，尚未面向所有开发者全面开放。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "IT之家",
-      "publishedAt": "2026-12-16T04:40:02.000Z",
-      "category": "国内AI",
-      "originalUrl": "https://www.ithome.com/1/042/670.htm",
-      "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797399859670_83a220cf",
-      "title": "7款AI管家，谁能推倒互联网的围墙？",
-      "summary": "7款AI管家，谁能推倒互联网的围墙？",
-      "content": "34亿美元涌入，AI管家却买不好一个沙发罩。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-16T04:01:00.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8242722.html",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     }
   ]
 }
