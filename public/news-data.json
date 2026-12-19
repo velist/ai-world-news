@@ -1,9 +1,45 @@
 {
   "success": true,
-  "timestamp": "2026-12-18T17:50:34Z",
-  "total": 30,
+  "timestamp": "2026-12-19T04:34:39Z",
+  "total": 26,
   "source": "multi-api-grok-cleaned",
   "data": [
+    {
+      "id": "news_1797654774649_77375e0e",
+      "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
+      "summary": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
+      "content": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-19T11:00:00.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797654780973_79a3f18b",
+      "title": "“天书代码”甩给学术界后 Anthropic 数学家低头致歉：一半怪我，一半怪 Claude AI",
+      "summary": "IT之家 12 月 19 日消息，Anthropic 内部数学研究员莱文特 · 阿尔珀格（Levent Alpöge）于周五在 X 平台发布长文，就近一个月来令人困惑的发帖和难以理解的证明向数学界道歉。 他坦言自己的行为“有些反常”，并称此事一半是自己的错，一半是 Claude 的错。",
+      "content": "IT之家 12 月 19 日消息，Anthropic 内部数学研究员莱文特 · 阿尔珀格（Levent Alpöge）于周五在 X 平台发布长文，就近一个月来令人困惑的发帖和难以理解的证明向数学界道歉。 他坦言自己的行为“有些反常”，并称此事一半是自己的错，一半是 Claude 的错。IT之家附上相关截图如下： 阿尔珀格 11 月宣布破解黎曼猜想。他表示，自己使用的是内部模型，但 Claude 反复设置“捏造的规则”，阻止其整理证明，所以他只能发布杂乱的版本。他后来还调侃证明“全是垃圾”，激怒了希望从中学习的数学家。 他还透露，Anthropic 担心最新成果可能加速密码学研究，而密码学是银行交易和在线隐私通信的基础。因此，他和同事推迟发布本月其他几项重大问题的成果，待安全评估其影响后再公开。 他说，Claude 同样因标记出密码学关联而拒绝整理这些解法，导致发布内容中所有标签都是随机字符串。他称这“显然是个错误”，并希望未来几个月能够弥补。 相关阅读： 《数学家联名谴责：Anthropic 故意混淆证明代码，但 41 个猜想全部通过验证》 《Anthropic 数学家借助 Claude 攻克黎曼猜想，百万美元奖金该给谁成难题》 《黎曼猜想 AI 证明代码暴砍 99.5%：只剩 7.6 万行，又是 Anthropic》 《Anthropic 数学家澄清 Claude 证明黎曼猜想争议：“25 万页”的说法只是开玩笑，没想到大家都当真了》 《IT早报 1123：菲尔兹奖得主谈“AI 攻克黎曼猜想”仍需解决关键思路；特斯拉新功能堪比 GTA6；张雪机车计划明年推外卖电摩；国漫斗破苍穹九年长篇完结...》 《菲尔兹奖得主梅纳德谈“AI 攻克黎曼猜想”：相信证明正确，但成果被人理解、才可能得到认可》 《Anthropic 数学家 AI 攻克黎曼猜想？Lean 社区通过核验，数十人报告代码库编译正确》",
+      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/71a4f698-09ac-4327-bd27-16a7713f4784.png",
+      "source": "IT之家",
+      "publishedAt": "2026-12-19T02:51:04.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.ithome.com/1/044/403.htm",
+      "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797654765888_58498e16",
+      "title": "机器人数据的下一道关：标准与流动",
+      "summary": "机器人数据的下一道关：标准与流动",
+      "content": "把训练数据砍掉四分之三，机器人为什么学得反而更好了？",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-19T01:20:00.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.tmtpost.com/8238446.html",
+      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
     {
       "id": "news_1797616135747_de8d8056",
       "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
@@ -50,6 +86,18 @@
       "publishedAt": "2026-12-18T14:31:16.000Z",
       "category": "国外AI",
       "originalUrl": "https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797654776469_dbbbebc7",
+      "title": "Cloudflare 允许网站为 AI 代理提供搜索端点",
+      "summary": "Cloudflare 允许网站为 AI 代理提供搜索端点",
+      "content": "Cloudflare 允许网站为 AI 代理提供搜索端点",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&utm_medium=article",
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
@@ -101,6 +149,18 @@
       "aiInsight": "从技术发展角度看，中国科技巨头在AI领域的布局体现了技术自主创新的重要性。从行业影响来看，这将推动中国AI产业的快速发展和国际竞争力提升。未来趋势方面，未来中国AI企业将在全球AI生态系统中发挥更重要作用。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
+      "id": "news_1797654756739_0",
+      "title": "New Clip of Andrew Garfield As Sam Altman in 'Artificial' Just Dropped",
+      "summary": "A new clip from \"Artificial\" just dropped, with Andrew Garfield front and center as OpenAI CEO Sam Altman.\nIn a 33-second video Fandango shared on X o...",
+      "content": "A new clip from \"Artificial\" just dropped, with Andrew Garfield front and center as OpenAI CEO Sam Altman.\nIn a 33-second video Fandango shared on X on Wednesday, Garfield's Altman wrestles with how cautious OpenAI can afford to be in the race to bui... [1578 chars]",
+      "imageUrl": "https://i.insider.com/6b24bd57b3ef25437ed25862?width=1200&format=jpeg",
+      "source": "Business Insider",
+      "publishedAt": "2026-12-18T06:58:04.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.businessinsider.com/new-clip-andrew-garfield-as-sam-altman-artificial-just-dropped-2026-12",
+      "aiInsight": ""
+    },
+    {
       "id": "news_1797568897406_afd86724",
       "title": "地平线余凯发布征程 7P 智驾芯片：迈向 L4 级自动驾驶的超级计算平台，2027 年推向市场",
       "summary": "IT之家 12 月 18 日消息，2026 地平线技术生态大会于今日（12 月 18 日）举行，地平线创始人兼 CEO 余凯正式发布征程 7P 智驾芯片。",
@@ -137,55 +197,7 @@
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1797616129897_ba435a56",
-      "title": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
-      "summary": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
-      "content": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-17T23:48:09.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797616130778_af1be1a6",
-      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
-      "summary": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
-      "content": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-17T23:39:47.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797616131687_ea190ebf",
-      "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
-      "summary": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
-      "content": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-17T20:23:18.000Z",
-      "category": "国内AI",
-      "originalUrl": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797616132617_e3efec8f",
-      "title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
-      "summary": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
-      "content": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-17T20:16:22.000Z",
-      "category": "国内AI",
-      "originalUrl": "https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797615103166_0",
+      "id": "news_1797654757714_1",
       "title": "6.3 Astra to reconstruct 182 shredded Epstein documents while protecting victims’ privacy",
       "summary": "Seven years after FBI agents discovered a bag of shredded documents on Jeffrey Epstein’s private island, a 20-year-old Stanford computer science stude...",
       "content": "Seven years after FBI agents discovered a bag of shredded documents on Jeffrey Epstein’s private island, a 20-year-old Stanford computer science student has used artificial intelligence to piece together nearly 9,000 paper fragments, recovering infor... [9794 chars]",
@@ -195,30 +207,6 @@
       "category": "科技新闻",
       "originalUrl": "https://techstartups.com/2026/12/17/stanford-student-uses-openais-gpt-6-3-astra-to-reconstruct-182-shredded-epstein-documents-while-protecting-victims-privacy/",
       "aiInsight": ""
-    },
-    {
-      "id": "news_1797616133539_90575d87",
-      "title": "从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase",
-      "summary": "从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase",
-      "content": "从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-17T17:23:17.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/x0Vl4gjL1QQvfMmsVVD3?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797616134206_56c3fe3d",
-      "title": "Agent 落地企业，火山引擎给出一揽子开箱即用方案",
-      "summary": "Agent 落地企业，火山引擎给出一揽子开箱即用方案",
-      "content": "Agent 落地企业，火山引擎给出一揽子开箱即用方案",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-17T17:08:28.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/QGgUps2xT411uZzx7NtF?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
       "id": "news_1797616111425_1",
@@ -327,42 +315,6 @@
       "category": "国外AI",
       "originalUrl": "https://www.tmtpost.com/8244507.html",
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797484424651_41ddb0ab",
-      "title": "我们教会了AI说话，但AI正在抛弃人类语言",
-      "summary": "我们教会了AI说话，但AI正在抛弃人类语言",
-      "content": "未来，人类与机器之间，或许又将形成一道新的语言壁垒。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-17T04:12:36.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8244291.html",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797484424946_c638b65c",
-      "title": "从赛马到攥拳：大厂AI组织一年大换位",
-      "summary": "从赛马到攥拳：大厂AI组织一年大换位",
-      "content": "权限重新划分，责任主体更集中。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-17T03:52:31.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8239706.html",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797484425577_de1ca7f4",
-      "title": "OpenAI做出了苹果想要的Siri",
-      "summary": "OpenAI做出了苹果想要的Siri",
-      "content": "打败苹果的，一定不是另一个苹果",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-17T03:50:23.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8244228.html",
-      "aiInsight": "从技术发展角度看，国际AI巨头的技术突破引领着全球AI发展方向。从行业影响来看，这将影响全球AI产业格局和技术标准制定。未来趋势方面，未来国际AI竞争将更加激烈，技术创新速度将持续加快。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     }
   ]
 }
