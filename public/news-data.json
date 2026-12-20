@@ -1,9 +1,93 @@
 {
   "success": true,
-  "timestamp": "2026-12-20T04:21:34Z",
-  "total": 24,
+  "timestamp": "2026-12-20T17:04:08Z",
+  "total": 23,
   "source": "multi-api-grok-cleaned",
   "data": [
+    {
+      "id": "news_1797786142243_bd62fa4a",
+      "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+      "summary": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+      "content": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-20T15:33:42.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797786148989_8414b078",
+      "title": "Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”",
+      "summary": "IT之家 12 月 20 日消息，英伟达官方 X 平台账号“NVIDIA AI”今日发文称：“试图限制研究让我们感到困惑”，并配上公司 CEO 黄仁勋此前的受访视频。 黄仁勋在视频中表示：“我们希望 AI 能够传播到每一个行业、每一个国家，惠及每一位研究人员和学生。",
+      "content": "IT之家 12 月 20 日消息，英伟达官方 X 平台账号“NVIDIA AI”今日发文称：“试图限制研究让我们感到困惑”，并配上公司 CEO 黄仁勋此前的受访视频。 黄仁勋在视频中表示：“我们希望 AI 能够传播到每一个行业、每一个国家，惠及每一位研究人员和学生。如果所有技术都是闭源的，那么开展研究会变得非常困难，在此基础上进行创新也同样困难。对于许多行业而言，开源是参与 AI 革命的必要条件。” 特斯拉 CEO 埃隆 · 马斯克在该帖下方留言表示赞同，称“说得有道理”。 据IT之家了解，这段视频是黄仁勋今年 3 月出席《Lex Fridman》视频博客的切片。黄仁勋当时还表示，一方面，业界需要将世界一流的 AI 模型作为专有产品推出；另一方面也需要将 AI 技术广泛普及。 当地时间周五，Anthropic 宣布扩大针对 AI 研究的安全限制措施，从下一代 Claude Opus 模型开始，将禁止用户利用该模型开展大语言模型预训练相关研究。随后杨立昆、Hugging Face CEO 克莱姆 · 德朗格、马斯克、Epic Games CEO 斯威尼等业界大佬纷纷出言反对。",
+      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/b702841a-9677-44bc-b21e-01b93eac789e.png",
+      "source": "IT之家",
+      "publishedAt": "2026-12-20T14:45:04.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.ithome.com/1/044/836.htm",
+      "aiInsight": "从技术发展角度看，AI芯片技术的发展直接影响着AI计算能力和效率的提升。从行业影响来看，这将加速AI在数据中心、边缘计算和消费电子领域的部署。未来趋势方面，未来AI芯片将更加注重能效比和专用化设计。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797786149044_56599da9",
+      "title": "7 项核心工艺：北京人形中试验证平台实现“机器人造机器人”",
+      "summary": "IT之家 12 月 20 日消息，据新华社报道，12 月 19 日在 2026 北京人形全球生态伙伴大会上，北京人形机器人创新中心有限公司 CTO 唐剑介绍，北京人形中试验证平台已实现“机器人造机器人”。",
+      "content": "IT之家 12 月 20 日消息，据新华社报道，12 月 19 日在 2026 北京人形全球生态伙伴大会上，北京人形机器人创新中心有限公司 CTO 唐剑介绍，北京人形中试验证平台已实现“机器人造机器人”。 据悉，该平台在国内率先落地“机器人智造机器人”产线，完成头部轴承压装、芯片安装、航插头装配等 7 项核心工艺的自主精密作业。 唐剑介绍，不同于传统工业机器人依赖固定工装的单一工序模式，该方案具备跨任务泛化与自进化能力，可灵活适配不同装配需求，保障量产本体的精度一致性，并为高端制造领域的柔性精密装配提供可复制的范式。 IT之家查询获悉，北京人形机器人创新中心中试验证平台今年 1 月 29 日在北京亦庄启动，占地 9,700 平方米，配备 500 台套试制生产与测试设备，具备年产能 5,000 台套能力，平均 1 小时可完成一台机器人整机组装。",
+      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/3a8eb702-3ee3-40fe-9ae6-12da0ab7958c.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11",
+      "source": "IT之家",
+      "publishedAt": "2026-12-20T14:24:29.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.ithome.com/1/044/835.htm",
+      "aiInsight": "从技术发展角度看，AI芯片技术的发展直接影响着AI计算能力和效率的提升。从行业影响来看，这将加速AI在数据中心、边缘计算和消费电子领域的部署。未来趋势方面，未来AI芯片将更加注重能效比和专用化设计。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797786149122_88a30104",
+      "title": "神舟二十四乘组在轨满月，朱杨柱突破 200 天将挑战一年期驻留",
+      "summary": "IT之家 12 月 20 日消息，中国载人航天工程办公室今日发布新一期视频。神舟二十四乘组在轨工作生活已近四周，工作进展顺利，其中航天员朱杨柱在轨时长已超 200 天。 在空间生命科学与人体研究领域，多项实验同步推进。中巴合作开展的“构建绿色微型工厂以支持太空生命可持续性”实验持续进行。",
+      "content": "IT之家 12 月 20 日消息，中国载人航天工程办公室今日发布新一期视频。神舟二十四乘组在轨工作生活已近四周，工作进展顺利，其中航天员朱杨柱在轨时长已超 200 天。 在空间生命科学与人体研究领域，多项实验同步推进。中巴合作开展的“构建绿色微型工厂以支持太空生命可持续性”实验持续进行。他们按计划对蓝藻培养样本进行拍照记录、观察和摇晃，并完成样品采集、存储。 围绕空间飞行对航天员感知与运动控制等方面的影响，乘组开展了在轨触觉感知、力量控制测试和视觉运动加工等相关实验，分别研究航天员触觉感受能力、精细动作控制的变化规律，以及重力对视觉运动信息加工过程的影响及机理。 在空间微重力物理科学领域，他们进行了两相系统实验柜内实验单元的更换、无容器柜实验腔体样品清理与更换等工作。 上周，神二十四乘组进驻空间站后的首次全系统压力应急演练按计划开展。演练模拟了空间站面临内部失压情况时进行紧急处置的全流程，提升航天员乘组的应急处置能力以及天地协同配合能力。 同时，他们还按计划完成医疗救护在轨训练，感受天地环境差异，熟悉微重力环境下的救护操作方式、施力特性等。 三名航天员使用相关仪器持续监测舱内环境，并完成了心电监测等医学检查，使用骨丢失对抗仪、神经肌肉刺激仪等设备对抗失重生理效应。 目前，神舟二十四号乘组在轨工作进展顺利。航天员朱杨柱连续在轨时长突破 200 天，队友们在核心舱内与他一起庆祝，仪式感拉满。 IT之家注意到，神舟二十一号乘组（张陆、武飞、张洪章），2025 年 10 月 31 日升空、2026 年 5 月 29 日返回，在轨 210 天，创单个乘组在轨驻留时长新纪录。按任务计划，朱杨柱将是我国首位执行一年期在轨驻留的航天员，将在驻留越过 210 天后正式刷新神二十一乘组的纪录。",
+      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/541aa169-1fdf-45e1-8240-a12b9c6c0c0e.png",
+      "source": "IT之家",
+      "publishedAt": "2026-12-20T13:50:43.000Z",
+      "category": "国内AI",
+      "originalUrl": "https://www.ithome.com/1/044/831.htm",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797786135539_14d796b3",
+      "title": "当AI不再稀缺，什么才是最值钱的资源？",
+      "summary": "当生产能力逐渐普及，发现新需求、创造新价值以及将这些价值传递给用户的能力，仍然决定着一家企业能够走多远。",
+      "content": "当生产能力逐渐普及，发现新需求、创造新价值以及将这些价值传递给用户的能力，仍然决定着一家企业能够走多远。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-20T10:13:04.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.tmtpost.com/8247069.html",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797786136142_9cf313b5",
+      "title": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
+      "summary": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
+      "content": "梁文锋把幻方量化挣钱的秘密“开源”了",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-20T08:46:15.000Z",
+      "category": "国内AI",
+      "originalUrl": "https://www.tmtpost.com/8246901.html",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797786136745_72739999",
+      "title": "告别按token算账，AI生意转向按结果成交",
+      "summary": "告别按token算账，AI生意转向按结果成交",
+      "content": "争夺的不只是调用量，更是在企业智能体工作流里拿到长期卡位权。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-20T06:48:07.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.tmtpost.com/8246993.html",
+      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
     {
       "id": "news_1797740390469_8f3ac781",
       "title": "连盲人都能跟着画眼影了，GPT-Live-1.2到底强在哪？",
@@ -41,15 +125,27 @@
       "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1797740412660_77375e0e",
-      "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
-      "summary": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
-      "content": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
+      "id": "news_1797786143393_8e1891f9",
+      "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
+      "summary": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
+      "content": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
       "source": "InfoQ中文",
-      "publishedAt": "2026-12-19T11:00:00.000Z",
+      "publishedAt": "2026-12-19T15:54:45.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797786144323_40f8da4d",
+      "title": "从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势",
+      "summary": "从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势",
+      "content": "从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-19T15:25:50.000Z",
       "category": "国外AI",
-      "originalUrl": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article",
+      "originalUrl": "https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1?utm_source=rss&utm_medium=article",
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
@@ -149,7 +245,7 @@
       "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1797740371919_0",
+      "id": "news_1797786126220_0",
       "title": "Stanford Student Uses A.I. To Reassemble Shredded Epstein Files",
       "summary": "A 20-year-old Stanford student is putting artificial intelligence to work ... enlisting ChatGPT Astra to reassemble shredded documents from the Epstei...",
       "content": "A 20-year-old Stanford student is putting artificial intelligence to work ... enlisting ChatGPT Astra to reassemble shredded documents from the Epstein Files.\nThijs Simonian -- a computer science student -- used the feature to assemble shredded paper... [696 chars]",
@@ -161,43 +257,7 @@
       "aiInsight": ""
     },
     {
-      "id": "news_1797616135747_de8d8056",
-      "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
-      "summary": "IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。",
-      "content": "IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。 该模型定价与上下文配置如下： 输入：每百万 Tokens 1.5 美元（IT之家注：现汇率约合 10.1 元人民币） 输出：每百万 Tokens 7.5 美元（现汇率约合 50.3 元人民币） Gemini Helium 拥有 100 万 Tokens 的上下文窗口。与上一代 Gemini Hydrogen 相比，Helium 性能更强、延迟更低、成本更优：在默认思考档位下，Helium 达到了 Hydrogen 的最高智能评分，同时输出 Tokens 消耗减少 40% 以上。 谷歌内部实时编程测试显示，中等思考档位下，Helium 预计成本降低 20% 至 30%；在 xhigh 档位下，编程回合完成速度最高提升至 2 倍。在 Zapier 最新的 AutomationBench v1.5 基准测试中，Helium 得分 52.0%，在多步骤业务工作流领域处于同级别领先水平，甚至超过部分更大的前沿模型；内部实时编程测试中，开发者取消或回滚其代码修改的比例减少 40%。在 Artificial Analysis Intelligence Index v5.1 榜单中，Helium 在 xhigh 思考档位得分 55，相比 Hydrogen 的 50 分有所提升，仅次于更大的前沿模型。 编程与子代理执行方面，Helium 擅长处理定向代码修改、bug 修复、后端拉取请求、UI 迭代、代码库全流程排查等任务，还可作为并行子代理运行研究、文件检索、实现类任务，配合更大的模型完成规划与协调。在 Arena Code Arena: WebDev 榜单中，Helium 得分 1755 分，相比 Hydrogen 的 1699 分提升 56 分，跻身榜单前十且成为前十中速度最快的模型。在 SWE-sweep 代码库 bug 排查修复测试中，xhigh 档位下使用 mini-SWE 框架时，Helium 得分 9.1%，优于 Hydrogen 的 5.3%，且单任务成本更低；使用 Antigravity CLI 工具配合并行子代理时，得分提升至 18.9%，高于 Hydrogen 的 13.5%。在 TrustyWebBench v1.8 安全代码生成内部评测中，Helium 得分 7.5%，大幅领先 Hydrogen 的 1.5%。 办公与长文本处理方面，在 AA-Briefcase 评测中，xhigh 档位下 Helium 总排名第 4，得分 1753 Elo，相比 Hydrogen 提升 190 分，演示类任务得分高出 262 分、分析类任务高出 239 分。在多领域高难度推理测试 HLE-Diamond 中，xhigh 档位下 Helium 得分 64.7%，高于 Hydrogen 的 58.8%。在 Agents’ Last Exam 多步骤任务评测中，Helium 得分 74.3%，高于 Hydrogen 的 67.3%。在 25.6 万至 100 万 Tokens 长度的 GraphWalks 长文本测试中，Helium 得分 86.8%，相比 Hydrogen 的 58.5% 提升近 30 分。 消费者端体验层面，Helium 作为本周上线的全新 Gemini 智能体的默认模型，在多步骤任务中速度更快、可靠性更强，可快速完成 PDF 作品集转 Google Slides、宠物保险比价、自定义 3D 节日装饰生成等任务。 在 Arena Agent Arena Index 榜单中，xhigh 档位下 Helium 得分 1284 分，高于 Hydrogen 的 1265 分，单任务中位耗时减少 43%，中位成本降低 17%，是榜单上速度第二快的模型，约以一半的中位成本（1.25 美元 vs 2.42 美元每任务）对标更大竞品的性能。 安全防护方面，Helium 强化了网络安全、生物风险相关的滥用防护，在 Gray Swan 生物红队评测中，成功攻击次数相比 Hydrogen 减少约 3 倍，同时对普通研究生级别科学问题的误拒率更低（3.9% vs Hydrogen 的 6.3%）。在间接提示注入 Indirect Prompt Injection Benchmark 2.0 测试中，15 轮攻击中仅 1.3% 的攻击成功，优于 Hydrogen 的 3.7%，以及同级竞品的 3.1% 至 9.0%。 目前 Gemini Helium 已全球推送：开发者可通过 Gemini API、Google AI Studio、Google Antigravity 调用；企业用户可通过 API 在 Gemini 商业版中使用该模型，也可通过 Google Antigravity 以及面向符合条件企业订阅陆续推出的部分 Google Workspace 功能使用；所有 Gemini App 用户均可使用该模型，Google AI Pro、Ultra 订阅用户还可在 Google 搜索 AI 模式以及部分 Google Workspace 功能中体验，免费用户会在自动模型选择机制下，匹配对应复杂程度的提示自动调用 Helium。",
-      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/30ac6b80-1443-4ba0-87ae-4f0c7b6e163c.png",
-      "source": "IT之家",
-      "publishedAt": "2026-12-18T16:46:18.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.ithome.com/1/044/345.htm",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797616135773_da80e6bc",
-      "title": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
-      "summary": "IT之家 12 月 18 日消息，哔哩哔哩今日介绍了此前已发布的多语言情感语音模型 IndexTTS 2.5，该模型的训练基于华为昇腾 NPU 实现。",
-      "content": "IT之家 12 月 18 日消息，哔哩哔哩今日介绍了此前已发布的多语言情感语音模型 IndexTTS 2.5，该模型的训练基于华为昇腾 NPU 实现。 该模型在 IndexTTS 2 的基础上，通过语义 codec 压缩、S2M 骨干升级、多语言建模和 GRPO 后训练，进一步兼顾多语言覆盖、情感表达与生成效率。 围绕这一模型，B站设计了面向昇腾 Atlas 800T A2 的原生训练技术方案，其自回归基座模型的训练链路覆盖前期数据预处理与后续大规模训练，各环节均基于昇腾 AI 基础软硬件平台完成。 在性能优化方面，据介绍，团队按 M1 至 M5 的顺序逐项开展优化治理，最终 step 时间从 4.5316 s 降至 2.7531 s，吞吐从 56.49 提升至 92.99 samples/s，累计提升 64.61%。 官方表示，IndexTTS 2.5 的昇腾实践把模型结构、语音数据、算子实现、显存策略与分布式调度放进同一条可验证的训练链路，证明昇腾 AI 算力也能够支撑复杂自回归语音模型稳定、高效地完成训练。 IT之家附相关链接： 官方 Demo：https://index-tts.github.io/index-tts2-5.github.io/ 官方代码社区：https://github.com/index-tts/index-tts 技术报告：https://arxiv.org/abs/2601.03888",
-      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/f99411af-3922-46c5-8e08-6deff5826129.jpg",
-      "source": "IT之家",
-      "publishedAt": "2026-12-18T15:16:18.000Z",
-      "category": "国内AI",
-      "originalUrl": "https://www.ithome.com/1/044/341.htm",
-      "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797616135799_36df20c8",
-      "title": "智谱：根据 2026 年度股份激励计划授予 84.1 万股 H 股的奖励，购买价每股 0.1 元",
-      "summary": "IT之家 12 月 18 日消息，智谱 12 月 18 日在港交所公告，董事会宣布，于 2026 年 12 月 18 日，公司根据 2026 年度股份激励计划授予涉及合共 840,964 股 H 股的奖励，该次授予需待激励对象接受后方可生效。",
-      "content": "IT之家 12 月 18 日消息，智谱 12 月 18 日在港交所公告，董事会宣布，于 2026 年 12 月 18 日，公司根据 2026 年度股份激励计划授予涉及合共 840,964 股 H 股的奖励，该次授予需待激励对象接受后方可生效。 激励对象的类别为员工参与者，奖励的购买价为每股 H 股人民币 0.1 元。上述奖励授予完成后，截至本公告发布之日，计划授权限额内尚有共计 42,536,834 股 H 股可供后续授予，其中针对服务提供者参与者的专项限额为 4,458,430 股 H 股。 公告显示，授予日（12 月 18 日）H 股收盘价为每股 510.0 港元（IT之家注：现汇率约合 437 元人民币）；归属期为 25 至 61 个月，且需达成授予函规定的绩效目标。 智谱称授予奖励有助于吸引及留住优秀人才，激励对象中均不包含公司董事、最高行政人员或主要股东，授予无需经股东批准。",
-      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/0cb5fb02-a637-4bd0-939b-4c5fa6a622ec.jpg",
-      "source": "IT之家",
-      "publishedAt": "2026-12-18T14:35:47.000Z",
-      "category": "国内AI",
-      "originalUrl": "https://www.ithome.com/1/044/332.htm",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797616127585_2bebf4a6",
+      "id": "news_1797786146438_2bebf4a6",
       "title": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
       "summary": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
       "content": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
@@ -209,7 +269,7 @@
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1797740414214_dbbbebc7",
+      "id": "news_1797786147352_dbbbebc7",
       "title": "Cloudflare 允许网站为 AI 代理提供搜索端点",
       "summary": "Cloudflare 允许网站为 AI 代理提供搜索端点",
       "content": "Cloudflare 允许网站为 AI 代理提供搜索端点",
@@ -219,78 +279,6 @@
       "category": "国外AI",
       "originalUrl": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&utm_medium=article",
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797616121613_c7462baa",
-      "title": "视频大模型，一年跑进决赛圈",
-      "summary": "视频大模型，一年跑进决赛圈",
-      "content": "最近两周有至少六款AI视频相关模型上线，背后是一个诱人的市场",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-18T11:31:26.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8245860.html",
-      "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797616122173_dcc0c203",
-      "title": "人工智能基础设施的另一面：从能力建设到价值体系构建",
-      "summary": "人工智能基础设施的另一面：从能力建设到价值体系构建",
-      "content": "超越五层蛋糕，重新思考智能时代的文明基座及安全体系。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-18T11:14:45.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8246124.html",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797616122716_4e7b0d1a",
-      "title": "机器人也有补贴了，中国会迎来下一个家电时代吗？",
-      "summary": "机器人也有补贴了，中国会迎来下一个家电时代吗？",
-      "content": "从冰箱到机器人，中国制造还需要一场消费革命。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-18T11:00:51.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8245518.html",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797616123386_cef6550b",
-      "title": "大厂进入“大收权时代”：AI竞争下字节、阿里、腾讯的三种集中逻辑",
-      "summary": "过去大厂可以按业务成熟度来分配权力——成熟业务放权、新业务收权；但AI竞争的特殊性在于，它同时要求资源高度集中和场景高度分散，这两股力量方向相反，架构调整因此面临更复杂的考验。",
-      "content": "过去大厂可以按业务成熟度来分配权力——成熟业务放权、新业务收权；但AI竞争的特殊性在于，它同时要求资源高度集中和场景高度分散，这两股力量方向相反，架构调整因此面临更复杂的考验。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-18T11:00:47.000Z",
-      "category": "国内AI",
-      "originalUrl": "https://www.tmtpost.com/8245726.html",
-      "aiInsight": "从技术发展角度看，中国科技巨头在AI领域的布局体现了技术自主创新的重要性。从行业影响来看，这将推动中国AI产业的快速发展和国际竞争力提升。未来趋势方面，未来中国AI企业将在全球AI生态系统中发挥更重要作用。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797740372189_1",
-      "title": "New Clip of Andrew Garfield As Sam Altman in 'Artificial' Just Dropped",
-      "summary": "A new clip from \"Artificial\" just dropped, with Andrew Garfield front and center as OpenAI CEO Sam Altman.\nIn a 33-second video Fandango shared on X o...",
-      "content": "A new clip from \"Artificial\" just dropped, with Andrew Garfield front and center as OpenAI CEO Sam Altman.\nIn a 33-second video Fandango shared on X on Wednesday, Garfield's Altman wrestles with how cautious OpenAI can afford to be in the race to bui... [1578 chars]",
-      "imageUrl": "https://i.insider.com/6b24bd57b3ef25437ed25862?width=1200&format=jpeg",
-      "source": "Business Insider",
-      "publishedAt": "2026-12-18T06:58:04.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.businessinsider.com/new-clip-andrew-garfield-as-sam-altman-artificial-just-dropped-2026-12",
-      "aiInsight": ""
-    },
-    {
-      "id": "news_1797740414831_ba435a56",
-      "title": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
-      "summary": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
-      "content": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-17T23:48:09.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     }
   ]
 }
