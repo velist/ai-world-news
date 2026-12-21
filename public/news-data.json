@@ -1,20 +1,80 @@
 {
   "success": true,
-  "timestamp": "2026-12-20T17:04:08Z",
-  "total": 23,
+  "timestamp": "2026-12-21T04:50:02Z",
+  "total": 24,
   "source": "multi-api-grok-cleaned",
   "data": [
     {
-      "id": "news_1797786142243_bd62fa4a",
-      "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
-      "summary": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
-      "content": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+      "id": "news_1797828491892_f52dc232",
+      "title": "前谷歌华人女工程师带队、4人9个月干出18万星开源爆款Orca：让Claude和Codex同台组队写代码",
+      "summary": "前谷歌华人女工程师带队、4人9个月干出18万星开源爆款Orca：让Claude和Codex同台组队写代码...",
+      "content": "前谷歌华人女工程师带队、4人9个月干出18万星开源爆款Orca：让Claude和Codex同台组队写代码",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
       "source": "InfoQ中文",
-      "publishedAt": "2026-12-20T15:33:42.000Z",
+      "publishedAt": "2026-12-21T09:55:40.000Z",
       "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+      "originalUrl": "https://www.infoq.cn/article/gEssMDuvMIQ48YmtMrPk?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797828487312_e23e35f7",
+      "title": "谷歌和OpenAI，抢的是还没读的那封邮件",
+      "summary": "谷歌和OpenAI，抢的是还没读的那封邮件",
+      "content": "谷歌手里有原件，ChatGPT手里可能有前因后果。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-21T03:50:29.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.tmtpost.com/8247716.html",
+      "aiInsight": "从技术发展角度看，ChatGPT技术的发展展示了大语言模型在自然语言理解和生成方面的突破性进展。从行业影响来看，这将推动AI在内容创作、客户服务、教育等多个行业的广泛应用。未来趋势方面，未来ChatGPT类产品将更加智能化，能够处理更复杂的多模态任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797828487696_327b6d97",
+      "title": "字节腾讯阿里重启烧钱大战：AI办公投放每月狂砸两亿",
+      "summary": "字节腾讯阿里重启烧钱大战：AI办公投放每月狂砸两亿",
+      "content": "大厂烧钱战场从C端换到AI办公。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-21T03:08:00.000Z",
+      "category": "国内AI",
+      "originalUrl": "https://www.tmtpost.com/8247609.html",
+      "aiInsight": "从技术发展角度看，中国科技巨头在AI领域的布局体现了技术自主创新的重要性。从行业影响来看，这将推动中国AI产业的快速发展和国际竞争力提升。未来趋势方面，未来中国AI企业将在全球AI生态系统中发挥更重要作用。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797828488090_982cb2f6",
+      "title": "纳德拉发长文警告：AI正在向全世界征收一笔永久性的税",
+      "summary": "纳德拉发长文警告：AI正在向全世界征收一笔永久性的税",
+      "content": "AI攻防催生“永久税”，纳德拉提议改革安全AI计费。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-21T02:54:00.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.tmtpost.com/8247593.html",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797828488471_e546e62b",
+      "title": "年末视频模型大战：资本加码三呆、LibTV，围攻字节Seedance？",
+      "summary": "年末视频模型大战：资本加码三呆、LibTV，围攻字节Seedance？",
+      "content": "决战视频模型之巅，谁会是最后赢家？",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-21T02:51:00.000Z",
+      "category": "国内AI",
+      "originalUrl": "https://www.tmtpost.com/8247592.html",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797828488853_75847af5",
+      "title": "通用大模型吞噬一切，这次轮到世界模型了",
+      "summary": "通用大模型吞噬一切，这次轮到世界模型了",
+      "content": "每一个处在产业黄昏的人，都曾相信自己不可替代。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-21T02:44:37.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.tmtpost.com/8247606.html",
+      "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
       "id": "news_1797786148989_8414b078",
@@ -27,6 +87,18 @@
       "category": "国外AI",
       "originalUrl": "https://www.ithome.com/1/044/836.htm",
       "aiInsight": "从技术发展角度看，AI芯片技术的发展直接影响着AI计算能力和效率的提升。从行业影响来看，这将加速AI在数据中心、边缘计算和消费电子领域的部署。未来趋势方面，未来AI芯片将更加注重能效比和专用化设计。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797828480256_0",
+      "title": "Check Out How Grok vs. ChapGPT Answer the Question: Did Muslims Build America?… Spoiler Alert: ChatGPT is Full of Sh*t!",
+      "summary": "Check Out How Grok vs. ChapGPT Answer the Question: Did Muslims Build America? Spoiler Alert: ChatGPT is Full of Sh*t! by Jim Hoft Dec. 20, 2026 8:30 ...",
+      "content": "How many people in America today are using Artificial Intelligence (AI) as a source for quick information on a desired topic?\nAccording to Grok AI about 42% of Americans use AI chatbots to AI chatbots (such as ChatGPT, Gemini, or Copilot) to search f... [2200 chars]",
+      "imageUrl": "https://www.thegatewaypundit.com/wp-content/uploads/2025/06/img_0236-1200x630.jpeg",
+      "source": "The Gateway Pundit",
+      "publishedAt": "2026-12-20T14:30:14.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.thegatewaypundit.com/2026/12/check-how-grok-vs-chapgpt-answer-question-did/",
+      "aiInsight": ""
     },
     {
       "id": "news_1797786149044_56599da9",
@@ -125,27 +197,15 @@
       "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1797786143393_8e1891f9",
-      "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
-      "summary": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
-      "content": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
+      "id": "news_1797828494054_77375e0e",
+      "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
+      "summary": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
+      "content": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
       "source": "InfoQ中文",
-      "publishedAt": "2026-12-19T15:54:45.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797786144323_40f8da4d",
-      "title": "从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势",
-      "summary": "从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势",
-      "content": "从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-19T15:25:50.000Z",
+      "publishedAt": "2026-12-19T11:00:00.000Z",
       "category": "国外AI",
-      "originalUrl": "https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1?utm_source=rss&utm_medium=article",
+      "originalUrl": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article",
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
@@ -221,43 +281,7 @@
       "aiInsight": "从技术发展角度看，国际AI巨头的技术突破引领着全球AI发展方向。从行业影响来看，这将影响全球AI产业格局和技术标准制定。未来趋势方面，未来国际AI竞争将更加激烈，技术创新速度将持续加快。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1797654780973_79a3f18b",
-      "title": "“天书代码”甩给学术界后 Anthropic 数学家低头致歉：一半怪我，一半怪 Claude AI",
-      "summary": "IT之家 12 月 19 日消息，Anthropic 内部数学研究员莱文特 · 阿尔珀格（Levent Alpöge）于周五在 X 平台发布长文，就近一个月来令人困惑的发帖和难以理解的证明向数学界道歉。 他坦言自己的行为“有些反常”，并称此事一半是自己的错，一半是 Claude 的错。",
-      "content": "IT之家 12 月 19 日消息，Anthropic 内部数学研究员莱文特 · 阿尔珀格（Levent Alpöge）于周五在 X 平台发布长文，就近一个月来令人困惑的发帖和难以理解的证明向数学界道歉。 他坦言自己的行为“有些反常”，并称此事一半是自己的错，一半是 Claude 的错。IT之家附上相关截图如下： 阿尔珀格 11 月宣布破解黎曼猜想。他表示，自己使用的是内部模型，但 Claude 反复设置“捏造的规则”，阻止其整理证明，所以他只能发布杂乱的版本。他后来还调侃证明“全是垃圾”，激怒了希望从中学习的数学家。 他还透露，Anthropic 担心最新成果可能加速密码学研究，而密码学是银行交易和在线隐私通信的基础。因此，他和同事推迟发布本月其他几项重大问题的成果，待安全评估其影响后再公开。 他说，Claude 同样因标记出密码学关联而拒绝整理这些解法，导致发布内容中所有标签都是随机字符串。他称这“显然是个错误”，并希望未来几个月能够弥补。 相关阅读： 《数学家联名谴责：Anthropic 故意混淆证明代码，但 41 个猜想全部通过验证》 《Anthropic 数学家借助 Claude 攻克黎曼猜想，百万美元奖金该给谁成难题》 《黎曼猜想 AI 证明代码暴砍 99.5%：只剩 7.6 万行，又是 Anthropic》 《Anthropic 数学家澄清 Claude 证明黎曼猜想争议：“25 万页”的说法只是开玩笑，没想到大家都当真了》 《IT早报 1123：菲尔兹奖得主谈“AI 攻克黎曼猜想”仍需解决关键思路；特斯拉新功能堪比 GTA6；张雪机车计划明年推外卖电摩；国漫斗破苍穹九年长篇完结...》 《菲尔兹奖得主梅纳德谈“AI 攻克黎曼猜想”：相信证明正确，但成果被人理解、才可能得到认可》 《Anthropic 数学家 AI 攻克黎曼猜想？Lean 社区通过核验，数十人报告代码库编译正确》",
-      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/71a4f698-09ac-4327-bd27-16a7713f4784.png",
-      "source": "IT之家",
-      "publishedAt": "2026-12-19T02:51:04.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.ithome.com/1/044/403.htm",
-      "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797654765888_58498e16",
-      "title": "机器人数据的下一道关：标准与流动",
-      "summary": "机器人数据的下一道关：标准与流动",
-      "content": "把训练数据砍掉四分之三，机器人为什么学得反而更好了？",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-19T01:20:00.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8238446.html",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797786126220_0",
-      "title": "Stanford Student Uses A.I. To Reassemble Shredded Epstein Files",
-      "summary": "A 20-year-old Stanford student is putting artificial intelligence to work ... enlisting ChatGPT Astra to reassemble shredded documents from the Epstei...",
-      "content": "A 20-year-old Stanford student is putting artificial intelligence to work ... enlisting ChatGPT Astra to reassemble shredded documents from the Epstein Files.\nThijs Simonian -- a computer science student -- used the feature to assemble shredded paper... [696 chars]",
-      "imageUrl": "https://imagez.tmz.com/image/6a/16by9/2026/12/18/6a25ae2bd47242f7aad7f3a5ab218c0e_xl.jpg",
-      "source": "TMZ",
-      "publishedAt": "2026-12-18T17:42:34.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmz.com/2026/12/18/stanford-student-uses-artificial-intelligence-to-piece-together-shredded-epstein-files/",
-      "aiInsight": ""
-    },
-    {
-      "id": "news_1797786146438_2bebf4a6",
+      "id": "news_1797828494589_2bebf4a6",
       "title": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
       "summary": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
       "content": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
@@ -266,18 +290,6 @@
       "publishedAt": "2026-12-18T14:31:16.000Z",
       "category": "国外AI",
       "originalUrl": "https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797786147352_dbbbebc7",
-      "title": "Cloudflare 允许网站为 AI 代理提供搜索端点",
-      "summary": "Cloudflare 允许网站为 AI 代理提供搜索端点",
-      "content": "Cloudflare 允许网站为 AI 代理提供搜索端点",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-18T12:00:00.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&utm_medium=article",
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     }
   ]
