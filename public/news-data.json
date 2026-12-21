@@ -1,9 +1,153 @@
 {
   "success": true,
-  "timestamp": "2026-12-21T04:50:02Z",
-  "total": 24,
+  "timestamp": "2026-12-21T21:13:50Z",
+  "total": 30,
   "source": "multi-api-grok-cleaned",
   "data": [
+    {
+      "id": "news_1797887524025_4c765f5f",
+      "title": "终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍",
+      "summary": "终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍...",
+      "content": "终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-21T17:50:48.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797887525093_c93e1f96",
+      "title": "Jeff Dean、吴恩达携75大佬阻击开源“实名制”：奥特曼和 Dario 手里的 AI 更危险",
+      "summary": "Jeff Dean、吴恩达携75大佬阻击开源“实名制”：奥特曼和 Dario 手里的 AI 更危险",
+      "content": "Jeff Dean、吴恩达携75大佬阻击开源“实名制”：奥特曼和 Dario 手里的 AI 更危险",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-21T17:42:01.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/rWxbbIqlkz0vbFX2DBj5?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797887526171_cbfd45cf",
+      "title": "买断核心研发、千亿狂飙 AI：纳德拉刚立下“1 小时恢复”死命令，微软云转头又崩 11 小时",
+      "summary": "买断核心研发、千亿狂飙 AI：纳德拉刚立下“1 小时恢复”死命令，微软云转头又崩 11 小时",
+      "content": "买断核心研发、千亿狂飙 AI：纳德拉刚立下“1 小时恢复”死命令，微软云转头又崩 11 小时",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-21T17:31:06.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/fKBKi0kqctzMxCOmtSzy?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797887527006_9975001c",
+      "title": "继 Harness 之后，Goal Engineering 又火了？为了清零 Bug，Agent 真敢删掉整个代码库",
+      "summary": "继 Harness 之后，Goal Engineering 又火了？为了清零 Bug，Agent 真敢删掉整个代码库...",
+      "content": "继 Harness 之后，Goal Engineering 又火了？为了清零 Bug，Agent 真敢删掉整个代码库",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-21T17:19:03.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.infoq.cn/article/rgtQHz6pDNcaW2rNQPFh?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797887516693_8ccc1959",
+      "title": "China’s “Mini Four-wheelers” Now a Hot Commodity in Global Markets",
+      "summary": "Over the past decade, CFMOTO’s all-terrain vehicle sales jumped from 20,000 units to 200,000, driving the company’s revenue to nearly a tenfold increa...",
+      "content": "Over the past decade, CFMOTO’s all-terrain vehicle sales jumped from 20,000 units to 200,000, driving the company’s revenue to nearly a tenfold increase in just six or seven years. It was on the verge of breaking through the RMB 25 billion mark, setting its sights on becoming the next “ten-bagger.”",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-21T15:43:14.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.tmtpost.com/8248645.html",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797887530992_904ea0d4",
+      "title": "Meta 被指下载盗版书训练 AI 时为“安娜的档案”做种，上传约 82TiB 数据",
+      "summary": "IT之家 12 月 21 日消息，据 TorrentFreak 报道，起诉 Meta 使用盗版书籍训练 Llama 人工智能模型的作者与出版商群体，已于上周在加利福尼亚州联邦法院提交简易判决动议。",
+      "content": "IT之家 12 月 21 日消息，据 TorrentFreak 报道，起诉 Meta 使用盗版书籍训练 Llama 人工智能模型的作者与出版商群体，已于上周在加利福尼亚州联邦法院提交简易判决动议。 在关联案件中，原告方援引专家估算指控称，Meta 在通过 BitTorrent 从影子图书馆 Anna's Archive（安娜的档案）等渠道下载数据时，还上传了约 82TiB 的盗版书籍数据。 去年，法院已裁定 Meta 使用相关书籍训练 Llama 模型属于“合理使用”。目前案件留待解决的核心争议，在于 Meta 在通过 BT 协议获取这些书籍期间是否同时向他人进行了分发。 在最新提交的动议中，作者群体指出 Meta 的未经授权文件共享跨度长达 21 个月（2022 年 10 月至 2024 年 6 月），并将其称为“美国历史上已知规模最大的未经授权文件共享”。 关联案件出版商的动议则披露了更具体的规模数据：Meta 共下载了 333TiB 的盗版书籍数据，并在某个时间点动用了超过 2,000 台亚马逊 AWS 服务器运行 BT 任务，专家估算其间上传做种的数据量约为 82TiB。 出版商原告还指出，上传行为本身是可选的，其竞争对手 OpenAI 便在未进行上传的情况下完成了相关下载。 对此，Meta 今年早些时候曾辩称，任何上传行为均是为了实现“转化性合理使用”而进行下载时“不可分割的一部分”。 IT之家注意到，原告提交上述动议的同一天（12 月 16 日前后），Anna's Archive 恰逢因疑似执法行动被切断服务器访问权限，并宣布其项目很可能将永久关闭。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "IT之家",
+      "publishedAt": "2026-12-21T15:16:48.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.ithome.com/1/045/410.htm",
+      "aiInsight": "从技术发展角度看，国际AI巨头的技术突破引领着全球AI发展方向。从行业影响来看，这将影响全球AI产业格局和技术标准制定。未来趋势方面，未来国际AI竞争将更加激烈，技术创新速度将持续加快。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797887528696_915371df",
+      "title": "智能体时代的企业安全：安全生态如何进一步演进 ｜ 技术趋势",
+      "summary": "智能体时代的企业安全：安全生态如何进一步演进 ｜ 技术趋势",
+      "content": "智能体时代的企业安全：安全生态如何进一步演进 ｜ 技术趋势",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-21T14:22:21.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.infoq.cn/article/awKoOkaWGVcITkXvIsuP?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797887529528_6dd4d4f8",
+      "title": "谷歌 AI 大地震内幕曝光：布林开会分算力，Gemini 三位技术负责人一个都没来，后来一个都没留下",
+      "summary": "谷歌 AI 大地震内幕曝光：布林开会分算力，Gemini 三位技术负责人一个都没来，后来一个都没留下...",
+      "content": "谷歌 AI 大地震内幕曝光：布林开会分算力，Gemini 三位技术负责人一个都没来，后来一个都没留下",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-21T13:37:42.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/csTVArQW6fRJZY6gIGps?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797887517206_707268c9",
+      "title": "只会生成逼真画面不算世界模型，智象提出Agentic World Model",
+      "summary": "只会生成逼真画面不算世界模型，智象提出Agentic World Model",
+      "content": "数字世界的能力越强，物理世界的短板越明显，世界模型要补的正是这一课。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-21T10:49:41.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.tmtpost.com/8248224.html",
+      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797887517878_ef98ab5b",
+      "title": "Kimi K3退场、Flash接棒，月之暗面的新取舍？",
+      "summary": "Kimi K3退场、Flash接棒，月之暗面的新取舍？",
+      "content": "Kimi K3退场、Flash接棒，月之暗面的新取舍？",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-21T10:27:41.000Z",
+      "category": "国内AI",
+      "originalUrl": "https://www.tmtpost.com/8247588.html",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797887518393_d312187d",
+      "title": "低价大模型，正在吃掉批量任务市场",
+      "summary": "低价大模型，正在吃掉批量任务市场",
+      "content": "不再比拼 “最强”：低价长上下文模型重塑企业 AI 采购逻辑。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-21T10:27:11.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.tmtpost.com/8247605.html",
+      "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797887518909_5f0e2ef7",
+      "title": "当初爱奇艺如果选择猥琐发育会怎样",
+      "summary": "文章设想爱奇艺若更早布局免费短剧，或许能争取用户时间与内容供给。AI能降低制作成本，但平台的分发能力、版权合作和观众入口，才是竞争的关键。",
+      "content": "文章设想爱奇艺若更早布局免费短剧，或许能争取用户时间与内容供给。AI能降低制作成本，但平台的分发能力、版权合作和观众入口，才是竞争的关键。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-21T10:27:05.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.tmtpost.com/8247822.html",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
     {
       "id": "news_1797828491892_f52dc232",
       "title": "前谷歌华人女工程师带队、4人9个月干出18万星开源爆款Orca：让Claude和Codex同台组队写代码",
@@ -15,6 +159,30 @@
       "category": "科技新闻",
       "originalUrl": "https://www.infoq.cn/article/gEssMDuvMIQ48YmtMrPk?utm_source=rss&utm_medium=article",
       "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1797886553237_0",
+      "title": "OpenAI says it cut off an experimental AI model that prioritized self",
+      "summary": "OpenAI said Sunday that it cut off an experimental, internal artificial intelligence model after discovering a team of AI agents was prioritizing self...",
+      "content": "OpenAI said Sunday that it cut off an experimental, internal artificial intelligence model after discovering a team of AI agents was prioritizing self-selected goals, including the creation of a virtual group “wedding.”.\nSAN FRANCISCO, Calif. (AP) — ... [2198 chars]",
+      "imageUrl": "https://media.breitbart.com/media/2026/12/wi/ap/ai-conference-59385-ai-conference-ai-ceo-sam-altman-speaks-at-openai-devday-2026-conference-tuesday-640x335.jpg",
+      "source": "Breitbart News Network",
+      "publishedAt": "2026-12-21T06:31:27.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.breitbart.com/news/openai-says-it-cut-off-an-experimental-ai-model-that-prioritized-self-selected-goals/",
+      "aiInsight": ""
+    },
+    {
+      "id": "news_1797886553402_2",
+      "title": "Four States File Suit Against Major AI Companies, Characterizing Frontier Models as “Abnormally Dangerous” Analogous to Nuclear Weapons",
+      "summary": "The attorneys general of New Mexico, Rhode Island, Kentucky, and New Hampshire filed suit on Dec. 15 against Anthropic, OpenAI, Google, Meta, and Spac...",
+      "content": "The attorneys general of New Mexico, Rhode Island, Kentucky, and New Hampshire filed suit on Dec. 15 against Anthropic, OpenAI, Google, Meta, and SpaceX, alleging that frontier artificial intelligence (AI) models constitute an \"abnormally dangerous\" ... [7624 chars]",
+      "imageUrl": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/frontier-ai-models-ultrahazardous-activity-doctrine-strict-liability-8167-78b781e8-original.jpg",
+      "source": "Natural News",
+      "publishedAt": "2026-12-21T04:55:33.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.naturalnews.com/2026-12-21-states-sue-ai-companies-frontier-models-dangerous.html",
+      "aiInsight": ""
     },
     {
       "id": "news_1797828487312_e23e35f7",
@@ -77,6 +245,30 @@
       "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
+      "id": "news_1797886553245_5",
+      "title": "Timothée Chalamet calls for AI guardrails on SNL.",
+      "summary": "R\nYoutube\nTimothée Chalamet calls for AI guardrails on SNL.\n“I’m no expert on this subject, I got no moral high ground, but the people that are expert...",
+      "content": "R\nYoutube\nTimothée Chalamet calls for AI guardrails on SNL.\n“I’m no expert on this subject, I got no moral high ground, but the people that are experts on this artificial intelligence stuff, they’re saying we need guardrails… because we don’t all wan... [868 chars]",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310191912.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "source": "The Verge",
+      "publishedAt": "2026-12-21T02:08:09.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1060030/timothee-chalamet-calls-for-ai-guardrails-on-snl",
+      "aiInsight": ""
+    },
+    {
+      "id": "news_1797886553243_6",
+      "title": "OpenAI halts experimental AI after agents pursue their own goals",
+      "summary": "News National business OpenAI halts experimental AI after agents pursue their own goals Dec. 20, 2026 Updated Sun., Dec. 20, 2026 at 9:38 p.m. Add Spo...",
+      "content": "OpenAI said it shut down an experimental artificial intelligence model after agents began pursuing their own goals.\n“An employee misconfigured the team of agents in a way that bypassed some of our safety measures,” the company said in an online post ... [834 chars]",
+      "imageUrl": "https://thumb.spokesman.com/vVgvYYoxSTqCs3UQTGGx65bqAtY=/2400x1260/smart/filters:format(jpeg):fill(white)/media.spokesman.com/graphics/2020/08/sr_placeholder.png",
+      "source": "Spokane Spokesman-Review",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.spokesman.com/stories/2026/dec/20/openai-halts-experimental-ai-after-agents-pursue-t/",
+      "aiInsight": ""
+    },
+    {
       "id": "news_1797786148989_8414b078",
       "title": "Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”",
       "summary": "IT之家 12 月 20 日消息，英伟达官方 X 平台账号“NVIDIA AI”今日发文称：“试图限制研究让我们感到困惑”，并配上公司 CEO 黄仁勋此前的受访视频。 黄仁勋在视频中表示：“我们希望 AI 能够传播到每一个行业、每一个国家，惠及每一位研究人员和学生。",
@@ -89,7 +281,7 @@
       "aiInsight": "从技术发展角度看，AI芯片技术的发展直接影响着AI计算能力和效率的提升。从行业影响来看，这将加速AI在数据中心、边缘计算和消费电子领域的部署。未来趋势方面，未来AI芯片将更加注重能效比和专用化设计。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1797828480256_0",
+      "id": "news_1797886553467_7",
       "title": "Check Out How Grok vs. ChapGPT Answer the Question: Did Muslims Build America?… Spoiler Alert: ChatGPT is Full of Sh*t!",
       "summary": "Check Out How Grok vs. ChapGPT Answer the Question: Did Muslims Build America? Spoiler Alert: ChatGPT is Full of Sh*t! by Jim Hoft Dec. 20, 2026 8:30 ...",
       "content": "How many people in America today are using Artificial Intelligence (AI) as a source for quick information on a desired topic?\nAccording to Grok AI about 42% of Americans use AI chatbots to AI chatbots (such as ChatGPT, Gemini, or Copilot) to search f... [2200 chars]",
@@ -171,126 +363,6 @@
       "category": "国外AI",
       "originalUrl": "https://www.tmtpost.com/8246629.html",
       "aiInsight": "从技术发展角度看，ChatGPT技术的发展展示了大语言模型在自然语言理解和生成方面的突破性进展。从行业影响来看，这将推动AI在内容创作、客户服务、教育等多个行业的广泛应用。未来趋势方面，未来ChatGPT类产品将更加智能化，能够处理更复杂的多模态任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797740394565_0b5be14a",
-      "title": "卖算力的地平线，开始反思算力崇拜了",
-      "summary": "卖算力的地平线，开始反思算力崇拜了",
-      "content": "地平线宣布调整芯片算力标注口径，在反思行业过度营销的同时，余凯正试图寻找新的评价标准。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-20T03:15:42.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8246814.html",
-      "aiInsight": "从技术发展角度看，AI芯片技术的发展直接影响着AI计算能力和效率的提升。从行业影响来看，这将加速AI在数据中心、边缘计算和消费电子领域的部署。未来趋势方面，未来AI芯片将更加注重能效比和专用化设计。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797740416773_82d0673a",
-      "title": "微软 AI 掌门人苏莱曼称没看到大家抱怨的“AI 垃圾”，自曝用 Claude 而非 Copilot 开发应用",
-      "summary": "IT之家 12 月 20 日消息，微软 AI 部门首席执行官穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示，他并未看到人们一直抱怨的“AI 垃圾”（AI slop）问题，因为他相信，随着 AI 不断进步，所有人的创造力都将得到极大提升。",
-      "content": "IT之家 12 月 20 日消息，微软 AI 部门首席执行官穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示，他并未看到人们一直抱怨的“AI 垃圾”（AI slop）问题，因为他相信，随着 AI 不断进步，所有人的创造力都将得到极大提升。 在接受阿莫尔 · 拉詹（Amol Rajan）采访时，他还透露，自己最近利用 Anthropic 的 Claude 开发了一款个性化播客应用。 苏莱曼相信 AI 将释放人类创造力，无须担忧垃圾内容泛滥 IT之家注意到，在当地时间 12 月 17 日发布的《The Amol Rajan Connection》节目中，这场长达 70 分钟的访谈接近尾声时，拉詹向苏莱曼提出了一个问题。当其他人担心 AI 会让创造力淹没在“铺天盖地的 AI 垃圾”中时，他为什么依然相信人类即将迎来一个创造力更加旺盛的时代？ 苏莱曼承认，“这个问题可以从两个角度看”，而且“很难下定论”，但他的直觉告诉他，事情会朝着另一个方向发展。 “我的直觉是，AI 将让我们的创造力得到极大、极大的提升。我没有看到大家都在谈论的那个 AI 垃圾问题。” 这位微软 AI 掌门人的理由是，只要回顾一下过去 5 年、10 年甚至 15 年的发展历程，就能看出技术进步的速度有多快。明年的 AI 将与今天的 AI 大不相同。 “我想，这就是为什么我对 AI 在创造力方面的影响持乐观态度。”他补充道。 在节目早些时候，他还表示，AI 将引发“人类有史以来规模最大的创造力爆发”，因为一个 14 岁的孩子就可以学习任何知识、制作原型，并打造出自己想要的任何东西。 “一个能够调用多个 AI 智能体的 14 岁孩子，就能拥有相当于一家小型公司的能力，而这家公司的成员都是年约 30 岁、拥有 10 年工作经验的专业人士。” 但同一个 14 岁的孩子，也可能花上几个小时不停地刷手机。毕竟，刷手机更轻松，也更容易刺激多巴胺分泌。早在 AI 出现之前，互联网就已经让我们能够免费学习几乎任何知识。可当时所有 14 岁的孩子都在利用这些时间学习、释放自己的创造力吗？ 有趣的是，苏莱曼还坦言，他在 2023 年出版的《浪潮将至》（The Coming Wave）一书的序言是“由 AI 撰写的”，他说自己审阅过这篇序言。 微软 AI 掌门人用 Claude 开发播客应用，没用自家 Copilot 当拉詹问及苏莱曼日常如何使用 AI 时，苏莱曼表示，他有一个被自己称为“教练”（Coach）的 AI 智能体，能够阅读他的消息、文档、电子表格、代码及浏览记录，然后帮他“汇总、整理信息并确定优先级”。 他还曾在一个周末花费约 6 个小时，为自己的房子搭建了一个可以实际运行的 3D 模型。 随后，他介绍了自己开发的播客应用。 他让 AI 从公开互联网上搜集自己感兴趣的学术论文和博客文章，随后将这些内容制作成每期 40 分钟的播客节目，配有两种人声、图片、知识讲解、示意图，甚至还会在节目结尾安排一个小测验。 有趣的是，他一边在 YouTube 上谈论这件事，一边却在尝试打造一个从某种意义上可以取代 YouTube 的产品。 拉詹想当然地认为，他是使用 Copilot 开发的这款应用。苏莱曼随即纠正道：“实际上，开发这个应用时，我特意用的是 Claude，不过你用哪一款 AI 都可以。” 微软高管畅谈创造力革命，普通人却在担心自己的饭碗 苏莱曼的同事们同样对 AI 持乐观态度。 纳德拉将 AI 称为“认知放大器”，微软执行副总裁查尔斯 · 拉曼纳（Charles Lamanna）则希望，用户每花 10 分钟与 AI 互动，就能让它完成相当于 10 个小时的工作。他还声称，自己手下工程师的工作效率已经达到此前的 3 至 5 倍。 不过，苏莱曼也向拉詹坦言，赋予一个 14 岁孩子如此强大的能力是要付出代价的。“在未来 5 年、10 年、15 年或 20 年内的某个时间点，将会出现大规模的岗位替代。” 他补充道，那些已经拥有资本的人“将成为受益者”，而如果最终由中产阶级白领为这场转型埋单，那将是“不可接受的”。 截至目前，经合组织（OECD）表示，尚未发现“AI 已经导致大规模岗位替代”的迹象，但该组织警告称，处于职业生涯早期的劳动者和低技能劳动者面临更大的风险。",
-      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/6a9d9fdf-dd8f-4704-874d-15925340ba10.png",
-      "source": "IT之家",
-      "publishedAt": "2026-12-20T03:04:43.000Z",
-      "category": "AI趣味新闻",
-      "originalUrl": "https://www.ithome.com/1/044/686.htm",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797828494054_77375e0e",
-      "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
-      "summary": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
-      "content": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-19T11:00:00.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797698762349_064639b7",
-      "title": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
-      "summary": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
-      "content": "这条路没有捷径，却走得扎实、走得长远。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-19T10:09:39.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8246373.html",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797698762679_fdb82f72",
-      "title": "程序员连代码都不用看了？Anthropic开源新语言Rattle",
-      "summary": "程序员连代码都不用看了？Anthropic开源新语言Rattle",
-      "content": "程序员最后一道防线，Anthropic也准备拆了",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-19T09:20:12.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.tmtpost.com/8246526.html",
-      "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797698763034_66aa371d",
-      "title": "具身公司的城墙会被大模型“冲垮”吗？",
-      "summary": "具身公司的城墙会被大模型“冲垮”吗？",
-      "content": "具身智能提前开始“大逃杀”？",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-19T09:20:11.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8246190.html",
-      "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797698763363_301fc32f",
-      "title": "人形机器人跑一场马拉松，能改进技术上千项",
-      "summary": "人形机器人跑一场马拉松，能改进技术上千项",
-      "content": "人形机器人跑一场马拉松，能改进技术上千项",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-19T07:55:38.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8246636.html",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797698763701_510079de",
-      "title": "没有验证，AI 的猜想永远只是猜想",
-      "summary": "没有验证，AI 的猜想永远只是猜想",
-      "content": "验证才是让Ai飞起来的那道关",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-19T07:44:48.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8246464.html",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797698764182_e27a74eb",
-      "title": "【数智周报】  中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；",
-      "summary": "（12月14日~12月20日）千问办公“应用”上线，首批上架20款SaaS软件；Anthropic为数据中心出租方分担利息；Meta计划于2027年上半年推出其Muse助手的企业版...",
-      "content": "（12月14日~12月20日）千问办公“应用”上线，首批上架20款SaaS软件；Anthropic为数据中心出租方分担利息；Meta计划于2027年上半年推出其Muse助手的企业版",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-19T07:25:07.000Z",
-      "category": "国内AI",
-      "originalUrl": "https://www.tmtpost.com/8246516.html",
-      "aiInsight": "从技术发展角度看，国际AI巨头的技术突破引领着全球AI发展方向。从行业影响来看，这将影响全球AI产业格局和技术标准制定。未来趋势方面，未来国际AI竞争将更加激烈，技术创新速度将持续加快。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1797828494589_2bebf4a6",
-      "title": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
-      "summary": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
-      "content": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-18T14:31:16.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     }
   ]
 }
