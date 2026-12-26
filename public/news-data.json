@@ -1,20 +1,44 @@
 {
   "success": true,
-  "timestamp": "2026-12-26T06:42:56Z",
-  "total": 30,
+  "timestamp": "2026-12-26T17:32:45Z",
+  "total": 21,
   "source": "multi-api-grok-cleaned",
   "data": [
     {
-      "id": "news_1798267274530_5a99c51b",
-      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
-      "summary": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
-      "content": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "id": "news_1798306258986_802496f0",
+      "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+      "summary": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+      "content": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
       "source": "InfoQ中文",
-      "publishedAt": "2026-12-26T10:00:00.000Z",
+      "publishedAt": "2026-12-26T15:42:31.000Z",
       "category": "国外AI",
-      "originalUrl": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
+      "originalUrl": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798306266914_da567a9a",
+      "title": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能",
+      "summary": "IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同时“关怀和无障碍”新增“随选朗读”功能，轻触内容即可朗读。",
+      "content": "IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同时“关怀和无障碍”新增“随选朗读”功能，轻触内容即可朗读。 IT之家整理如下： 系统 新增录屏批注功能，录屏时支持实时手写、圈画、标注重点，边录边批注，内容更直观 (开启录屏> 点击录屏实况胶囊，进入实况卡片 > 点击画笔图标) 优化系统稳定性，让您的手机运行更稳定 关怀和无障碍 新增随选朗读功能，开启后点击工具栏的手指图标，轻触内容即可朗读；点击工具栏播放图标还可自动朗读全文，为您带来更便捷、更贴心的使用体验 (设置> 关怀和无障碍 > 随选朗读) 显示 优化桌面壁纸的显示效果 应用 优化部分应用的视频播放体验 安全 合入 2026 年 12 月安全补丁，增强系统安全",
+      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/1da9ff4c-fafb-4d2a-850a-4e2bedd2c027.jpg",
+      "source": "IT之家",
+      "publishedAt": "2026-12-26T15:03:12.000Z",
+      "category": "国内AI",
+      "originalUrl": "https://www.ithome.com/1/047/988.htm",
+      "aiInsight": "从技术发展角度看，中国科技巨头在AI领域的布局体现了技术自主创新的重要性。从行业影响来看，这将推动中国AI产业的快速发展和国际竞争力提升。未来趋势方面，未来中国AI企业将在全球AI生态系统中发挥更重要作用。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798306254014_3cdbb944",
+      "title": "AI圈发起“反Anthropic”运动，中国公司也下场了",
+      "summary": "AI圈发起“反Anthropic”运动，中国公司也下场了",
+      "content": "StartLux（原点星辉）成为国内首家明确表态“去Anthropic”的AI公司。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-26T08:17:30.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.tmtpost.com/8253935.html",
+      "aiInsight": "从技术发展角度看，国际AI巨头的技术突破引领着全球AI发展方向。从行业影响来看，这将影响全球AI产业格局和技术标准制定。未来趋势方面，未来国际AI竞争将更加激烈，技术创新速度将持续加快。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
       "id": "news_1798267281099_fd7a4e41",
@@ -77,31 +101,7 @@
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1798267275663_baa111d1",
-      "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
-      "summary": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
-      "content": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-25T18:00:00.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798267276505_7fcaf187",
-      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "summary": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "content": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-25T16:46:57.000Z",
-      "category": "国内AI",
-      "originalUrl": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798261985822_0",
+      "id": "news_1798306242246_0",
       "title": "AI agents fall in love? OpenAI reveals bizarre virtual wedding",
       "summary": "OpenAI has revealed new details about a “virtual wedding” organized by its artificial intelligence agents, shedding more light on an experiment that r...",
       "content": "OpenAI has revealed new details about a “virtual wedding” organized by its artificial intelligence agents, shedding more light on an experiment that raised questions about AI autonomy and safety.\nThe ChatGPT maker had suspended an experimental AI mod... [3367 chars]",
@@ -137,31 +137,7 @@
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1798267277628_391437e2",
-      "title": "亚麻人用 AI 改写的工作日常：走进亚马逊云科技的真实工作现场",
-      "summary": "亚麻人用 AI 改写的工作日常：走进亚马逊云科技的真实工作现场",
-      "content": "亚麻人用 AI 改写的工作日常：走进亚马逊云科技的真实工作现场",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-25T15:27:51.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/video/9G1vEwxKNxxCZDXKQyop?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798267278513_952d051a",
-      "title": "超一年没手写代码，团队连长期路线图都取消了！Claude Code 之父公开最新AI编程工作流",
-      "summary": "超一年没手写代码，团队连长期路线图都取消了！Claude Code 之父公开最新AI编程工作流",
-      "content": "超一年没手写代码，团队连长期路线图都取消了！Claude Code 之父公开最新AI编程工作流",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-25T15:21:09.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/53f1kVyZty9TVfMJLMFO?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798261985246_1",
+      "id": "news_1798306241944_1",
       "title": "One of my favorite pieces I worked on this year was a feature on AI safety auditors.",
       "summary": "H\nThe Verge\nOne of my favorite pieces I worked on this year was a feature on AI safety auditors.\nEven though I had pitched it months before the summer...",
       "content": "H\nThe Verge\nOne of my favorite pieces I worked on this year was a feature on AI safety auditors.\nEven though I had pitched it months before the summer of high-profile AI hacks, seeking to bring a semi-niche aspect of the AI industry into the public e... [912 chars]",
@@ -173,19 +149,7 @@
       "aiInsight": ""
     },
     {
-      "id": "news_1798267279354_86631a29",
-      "title": "一个销冠 Agent 项目，看清 FDE 怎么干活",
-      "summary": "一个销冠 Agent 项目，看清 FDE 怎么干活",
-      "content": "一个销冠 Agent 项目，看清 FDE 怎么干活",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-25T15:00:00.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/1tObez0eIqwVvO0rCCQq?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798261988270_2",
+      "id": "news_1798306244102_2",
       "title": "Movie review: ‘Artificial’ a stark warning about the rise, risk of AI",
       "summary": "To share the story of your loved one, you can submit an obituary using any of the following methods:\nEmail: Please include the information from our Ob...",
       "content": "To share the story of your loved one, you can submit an obituary using any of the following methods:\nEmail: Please include the information from our Obituary Checklist (referenced below) to obits@pioneerpress.com.\nOnline: Use our Self-Service Portal f... [9311 chars]",
@@ -269,7 +233,7 @@
       "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1798261985252_3",
+      "id": "news_1798306242544_3",
       "title": "OpenAI releases bizarre images created by AI bots that got married and had a 'daughter'",
       "summary": "OpenAI released haunting images from a virtual wedding in which its artificial intelligence bots puckered up, exchanged vows and celebrated their unio...",
       "content": "OpenAI released haunting images from a virtual wedding in which its artificial intelligence bots puckered up, exchanged vows and celebrated their unions in a fantasy world of their own making.\nThe surreal snapshots show bizarre scenes generated by 17... [3074 chars]",
@@ -290,78 +254,6 @@
       "publishedAt": "2026-12-24T18:13:11.000Z",
       "category": "国内AI",
       "originalUrl": "https://www.infoq.cn/article/rWkOEexC2tmBTze1BQKB?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798267255033_4",
-      "title": "OpenAI's Altman Warns AI Has Reached a Turning Point, Urges Stronger Federal Oversight",
-      "summary": "OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media po...",
-      "content": "OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas.\nHis latest appeal for stronger g... [4208 chars]",
-      "imageUrl": "https://www.usnews.com/dims4/USNEWS/b5fe268/2147483647/thumbnail/970x647/quality/85/?url=https%3A%2F%2Fwww.usnews.com%2Fcmsmedia%2Fb0%2Ff5f63f77764938756a6e1bb99b7b70%2F5976cf490f424eaabf4b2068f75abec7Open_AI_Conference_59385.jpg",
-      "source": "U.S. News & World Report",
-      "publishedAt": "2026-12-24T17:18:00.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.usnews.com/news/best-states/washington-dc/articles/2026-12-24/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight",
-      "aiInsight": ""
-    },
-    {
-      "id": "news_1798261985343_5",
-      "title": "‘Artificial’ is tragicomic portrait of progress, betrayal and OpenAI",
-      "summary": "By LINDSEY BAHR, AP Film Writer\nIn the story of how OpenAI became OpenAI, Sam Altman doesn’t enter the picture for some time. “Artificial,” a new film...",
-      "content": "By LINDSEY BAHR, AP Film Writer\nIn the story of how OpenAI became OpenAI, Sam Altman doesn’t enter the picture for some time. “Artificial,” a new film directed by Luca Guadagnino, begins in 2003, a year before Facebook was founded and the year Altman... [4850 chars]",
-      "imageUrl": "https://www.courant.com/wp-content/uploads/2026/12/Film_Review_-_Artificial_79872-1.jpg?w=1556&h=1038",
-      "source": "Hartford Courant",
-      "publishedAt": "2026-12-24T16:18:48.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.courant.com/2026/12/24/artificial-movie-review/",
-      "aiInsight": ""
-    },
-    {
-      "id": "news_1798137012404_8c644b1d",
-      "title": "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路",
-      "summary": "IT之家 12 月 24 日消息，据华为计算官方公众号消息，潞晨科技联合昇腾发布基于 Colossal-AI 的物理 AI 高效训练解决方案，实现了国内算力平台上从世界模型适配、分布式训练、算子优化、精度验证到闭环仿真评测的全链路打通。",
-      "content": "IT之家 12 月 24 日消息，据华为计算官方公众号消息，潞晨科技联合昇腾发布基于 Colossal-AI 的物理 AI 高效训练解决方案，实现了国内算力平台上从世界模型适配、分布式训练、算子优化、精度验证到闭环仿真评测的全链路打通。 据介绍，该方案已支持 Cosmos3-Edge、CloudRobo-WM 1.2 等世界模型，在保障训练精度的同时，实现端到端训练算效达到海外主流算力平台官方框架的 1.48 倍，单样本算力租赁成本降低约 65%，可为具身智能及物理 AI 领域提供高效、稳定、低成本、可复用的国内算力训练方案。 另外，潞晨团队以 Cosmos3-Edge 为例，在昇腾集群上验证了 Colossal-AI 的分布式训练效率、稳定性和数值精度： 分布式协同方面，本次世界模型训练在 6 台服务器、共 48 卡昇腾 Atlas 800T A2 集群上进行。数据为 DROID 中筛选出的约 1216 万个片段，全局批量 8064（官方为 8192），输入保持 544×736 的原始分辨率，共训练 10,000 步，约 6 个 epoch。全程未出现显存溢出，单卡显存占用稳定在 51.7 GiB，动作损失由 1.097 降至 0.0041。 训练效率方面，单机 8 卡的初始版本为每秒 7.8 个样本，扩展到 6 机 48 卡后达到 53.32 个，折算到单机的效率约为初始版本的 1.13 倍。单步耗时中，视频编码占 48.2%，模型的反向传播占 41.3%，Colossal-AI 围绕这两项进行优化，将数据等待时间压到 2 秒以内，同时将显存保护由 8 GiB 调整为 4 GiB，消除了约 30 GiB 的显存抖动。在潞晨开展的同配方训练对比中，使用 Colossal-AI 在 Atlas 800T A2 上训练，端到端算效为使用官方框架在海外主流算力平台上训练的 1.48 倍。潞晨按测试时的市场租赁价测算，单样本算力成本约低 65%，按设备采购价折算约低 39%。 模型精度正确性与效果方面，Colossal-AI 在昇腾上与海外主流算力平台上的对照训练相比，前向结果的偏差中位数为 0.04 个 BF16 最小精度单位，损失曲线走势一致。训练得到的模型在 RoboLab 中进行了闭环评测。RoboLab 基于 Isaac Sim 构建，包含 120 个桌面操作任务，每个任务运行 10 局。潞晨团队评测了训练过程中的 9 个检查点，成功率由第 1 个 epoch 的 5.67% 上升到 10,000 步时的 20.00%。 除世界模型之外，语言模型仍然是常见的训练需求。Colossal-AI 近期支持的一批新模型也已经可以在昇腾上训练，包括 Qwen3.5 至 Qwen3.8 系列，以及 Qwen4 等最新模型。其中 Qwen3.5 和 Qwen3.8 采用的 Gated DeltaNet 线性注意力与常规注意力共用同一个入口，在昇腾上同样做了与海外主流硬件平台的精度对照。 华为官方表示，硬件决定算力的规模，软件在很大程度上决定这些算力能够创造多少智能。 目前，上述成果已开源在 Colossal-AI，IT之家附地址如下： Colossal-AI 开源地址：https://github.com/hpcaitech/ColossalAI Cosmos3 edge 方案：https://github.com/hpcaitech/ColossalAI/blob/main/examples/worldmodel/cosmos3/README.md CloudRobo wm 1.2 方案：https://github.com/hpcaitech/ColossalAI/blob/main/examples/worldmodel/cloudrobo_wm/README.md",
-      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/2f287492-5362-4c7f-9689-d36deb06df59.jpg",
-      "source": "IT之家",
-      "publishedAt": "2026-12-24T15:55:10.000Z",
-      "category": "国内AI",
-      "originalUrl": "https://www.ithome.com/1/047/237.htm",
-      "aiInsight": "从技术发展角度看，中国科技巨头在AI领域的布局体现了技术自主创新的重要性。从行业影响来看，这将推动中国AI产业的快速发展和国际竞争力提升。未来趋势方面，未来中国AI企业将在全球AI生态系统中发挥更重要作用。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798137012435_d7f3f5bc",
-      "title": "OpenAI 更新 AI 研究加速报告，模型能力提升步伐加快",
-      "summary": "IT之家 12 月 24 日消息，OpenAI 昨日在官网更新《研究加速：参差不齐的能力前沿》研究报告，将 7 款此前未公开的内部模型、最新的公开模型纳入自研综合能力指数 OpenAI ECI 的统计范围。",
-      "content": "IT之家 12 月 24 日消息，OpenAI 昨日在官网更新《研究加速：参差不齐的能力前沿》研究报告，将 7 款此前未公开的内部模型、最新的公开模型纳入自研综合能力指数 OpenAI ECI 的统计范围。 据最新 OpenAI ECI 指标，该公司模型最高得分于 2025 年上涨约 9 分，2026 年进一步上涨约 22 分，表明模型能力提升速度有所加快。 截至 11 月 22 日的四周内，活跃研究人员人均开展的实验数量达到 2025 年基准水平的 2.83 倍。对比 10 月 18 日和 11 月 24 日的两个 28 天统计周期，研究人员每日 Token 用量中位数增长 3%，按 API 公开标价折算的费用中位数却下降 44%，部分归功于模型效率的提升。 OpenAI 称研究员正越来越频繁地使用 AI 智能体，调整相应工作流程，但不同研究任务的效率提升幅度并不均衡。公司将继续追踪相关指标，为 AI 能力发展速度及递归自我改进（IT之家注：RSI）治理提供参考。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "IT之家",
-      "publishedAt": "2026-12-24T14:58:54.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.ithome.com/1/047/226.htm",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798136998814_6e057579",
-      "title": "三代模型，一条长线：面壁智能要把AI带进生活现场",
-      "summary": "三代模型，一条长线：面壁智能要把AI带进生活现场",
-      "content": "全球首个原生全双工全模态智能体模型MiniCPM-o 5.5正式亮相。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-24T14:29:27.000Z",
-      "category": "国内AI",
-      "originalUrl": "https://www.tmtpost.com/8252328.html",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798136999449_17fb732c",
-      "title": "China's E-commerce Giant JD.com's Bailout for Dreame",
-      "summary": "Dreame is in a major transition phase — receiving a bailout from JD.com, pausing its planned Hong Kong IPO, and shifting focus after cutting jobs, clo...",
-      "content": "Dreame is in a major transition phase — receiving a bailout from JD.com, pausing its planned Hong Kong IPO, and shifting focus after cutting jobs, closing its car business and expanding into new product lines and markets.",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-24T13:49:35.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8252506.html",
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     }
   ]
