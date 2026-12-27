@@ -1,20 +1,92 @@
 {
   "success": true,
-  "timestamp": "2026-12-26T17:32:45Z",
-  "total": 21,
+  "timestamp": "2026-12-27T05:01:03Z",
+  "total": 24,
   "source": "multi-api-grok-cleaned",
   "data": [
     {
-      "id": "news_1798306258986_802496f0",
-      "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
-      "summary": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
-      "content": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+      "id": "news_1798347556270_05b35196",
+      "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+      "summary": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+      "content": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
       "source": "InfoQ中文",
-      "publishedAt": "2026-12-26T15:42:31.000Z",
+      "publishedAt": "2026-12-27T11:00:00.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798347557873_e3a2c18b",
+      "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+      "summary": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+      "content": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-27T10:00:00.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798347565716_1b90234b",
+      "title": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
+      "summary": "IT之家 12 月 27 日消息，优必选工业人形机器人昨日累计下线突破 5000 台。从第 1000 台到第 5000 台，恰好一年。 IT之家从优必选科技公众号获悉，2023 年 12 月 29 日，该品牌首台工业人形机器人 Walker S 亮相。",
+      "content": "IT之家 12 月 27 日消息，优必选工业人形机器人昨日累计下线突破 5000 台。从第 1000 台到第 5000 台，恰好一年。 IT之家从优必选科技公众号获悉，2023 年 12 月 29 日，该品牌首台工业人形机器人 Walker S 亮相。2025 年 12 月 26 日，第 1000 台优必选工业人形机器人 Walker S2 在柳州下线。2026 年 9 月，优必选万台级工业人形机器人超级智慧工厂投产，多款机型并行量产。 如今在优必选柳州超级智慧工厂，数十台 Walker S3 可以同步自主出箱，一台 Walker S3 跑步登场，接过工牌。 作为参考，优必选 Walker S3 发布于今年 11 月末，其身高 174cm，采用航空级轻量化材料，重 59.3kg（下降 14.29%），核心零部件大幅精简，线束数量下降 66%，螺丝数量减少 50%；全身 51 DoF，采用全新髋关节结构设计，支持 2 m/s 拟人行走。 Walker S3 采用模块化快拆设计，手臂和末端执行器快拆快换，故障修复时间下降 76 %；采用车规级零部件标准，总装复杂度降低 40%；供应链全链条国产化率超 93%。",
+      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/ad20b607-b086-475d-a813-06d5492e0774.png",
+      "source": "IT之家",
+      "publishedAt": "2026-12-27T04:01:00.000Z",
       "category": "国外AI",
-      "originalUrl": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
+      "originalUrl": "https://www.ithome.com/1/048/097.htm",
+      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798347565780_41dc24ca",
+      "title": "吸干流量却零分成：Meta 版权诉讼案法庭文件解封，内部员工坦言 AI 正截留出版商流量",
+      "summary": "IT之家 12 月 27 日消息，随着 AI 助手能够直接向用户提供问题答案，传统出版商担心越来越多读者将利用 AI 抓取信息，不再访问原始网站。而最新解封的法庭文件显示，Meta 部分员工此前已经意识到这一问题，并向公司发起警告。",
+      "content": "IT之家 12 月 27 日消息，随着 AI 助手能够直接向用户提供问题答案，传统出版商担心越来越多读者将利用 AI 抓取信息，不再访问原始网站。而最新解封的法庭文件显示，Meta 部分员工此前已经意识到这一问题，并向公司发起警告。 综合外媒 The Verge 报道，当地时间 12 月 23 日，美国《企业家》杂志出版商 Entrepreneur Media 诉 Meta 侵犯版权一案中，一份未经删节的法律文件正式公开，此前被涂黑的约 4600 个单词得以披露。 参考文件，其中显示 Meta 内部员工曾警告公司，称“Meta AI 正在将用户流量从出版商网站引走，却没有与内容提供方分享相应收益”。文件还引用了一项内部测试结果，显示 Meta AI 回答中引用外部链接的比例仅为 0.24%。 IT之家注意到，这起版权诉讼最初由 Entrepreneur Media 于 2025 年 11 月提起。该公司指控 Meta 未经许可，使用其商业杂志和实用指南类书籍训练 Llama 系列 AI 模型。Meta 承认，在训练 Llama 4 时使用了来自该出版商网站的约 71.5 万条网页记录。 目前，法官尚未就本起案件作出裁决。Meta 通过 AI 直接提供答案、减少用户跳转外部网站的产品策略，及其是否侵犯出版商版权等问题，仍有待法院进一步审理。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "IT之家",
+      "publishedAt": "2026-12-27T02:58:58.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.ithome.com/1/048/036.htm",
+      "aiInsight": "从技术发展角度看，国际AI巨头的技术突破引领着全球AI发展方向。从行业影响来看，这将影响全球AI产业格局和技术标准制定。未来趋势方面，未来国际AI竞争将更加激烈，技术创新速度将持续加快。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798347550892_754e4dec",
+      "title": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
+      "summary": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
+      "content": "人类指令不足3%，Anthropic要管束十倍大的AI“影子公司”。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-27T02:24:07.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.tmtpost.com/8252991.html",
+      "aiInsight": "从技术发展角度看，国际AI巨头的技术突破引领着全球AI发展方向。从行业影响来看，这将影响全球AI产业格局和技术标准制定。未来趋势方面，未来国际AI竞争将更加激烈，技术创新速度将持续加快。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798347551440_9a21f201",
+      "title": "沉迷AI的老板们，生意更好做了吗？",
+      "summary": "沉迷AI的老板们，生意更好做了吗？",
+      "content": "活干快了，钱没多赚。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-27T01:17:48.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.tmtpost.com/8254088.html",
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798347551990_f4b85974",
+      "title": "AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发",
+      "summary": "AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发",
+      "content": "这道门拦的是风险，还是别人的进度？",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-27T01:07:35.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.tmtpost.com/8254231.html",
+      "aiInsight": "从技术发展角度看，国际AI巨头的技术突破引领着全球AI发展方向。从行业影响来看，这将影响全球AI产业格局和技术标准制定。未来趋势方面，未来国际AI竞争将更加激烈，技术创新速度将持续加快。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
       "id": "news_1798306266914_da567a9a",
@@ -27,6 +99,30 @@
       "category": "国内AI",
       "originalUrl": "https://www.ithome.com/1/047/988.htm",
       "aiInsight": "从技术发展角度看，中国科技巨头在AI领域的布局体现了技术自主创新的重要性。从行业影响来看，这将推动中国AI产业的快速发展和国际竞争力提升。未来趋势方面，未来中国AI企业将在全球AI生态系统中发挥更重要作用。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798347540139_0",
+      "title": "Andrew Garfield's Artificial Surprised Me, And I Need To Talk About It",
+      "summary": "Artificial is cathartic because it makes people (me) who aren't fans of the overuse of AI and ChatGPT feel seen. We may not be the crazy ones for figh...",
+      "content": "Artificial is cathartic because it makes people (me) who aren't fans of the overuse of AI and ChatGPT feel seen. We may not be the crazy ones for fighting so adamantly against it. And for appreciating when artists don’t use it.\nI saw an early screeni... [3033 chars]",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/G93GuNS9aDe5mQQnHjegZa-2000-80.jpg",
+      "source": "CinemaBlend",
+      "publishedAt": "2026-12-26T13:05:00.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.cinemablend.com/movies/andrew-garfield-artificial-surprised-me-need-talk-about-it",
+      "aiInsight": ""
+    },
+    {
+      "id": "news_1798347561140_5a99c51b",
+      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "summary": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "content": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-26T10:00:00.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
       "id": "news_1798306254014_3cdbb944",
@@ -101,7 +197,31 @@
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1798306242246_0",
+      "id": "news_1798347562136_baa111d1",
+      "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+      "summary": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+      "content": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-25T18:00:00.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798347562846_7fcaf187",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "summary": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "content": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-25T16:46:57.000Z",
+      "category": "国内AI",
+      "originalUrl": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798347540482_1",
       "title": "AI agents fall in love? OpenAI reveals bizarre virtual wedding",
       "summary": "OpenAI has revealed new details about a “virtual wedding” organized by its artificial intelligence agents, shedding more light on an experiment that r...",
       "content": "OpenAI has revealed new details about a “virtual wedding” organized by its artificial intelligence agents, shedding more light on an experiment that raised questions about AI autonomy and safety.\nThe ChatGPT maker had suspended an experimental AI mod... [3367 chars]",
@@ -137,7 +257,7 @@
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1798306241944_1",
+      "id": "news_1798347540454_2",
       "title": "One of my favorite pieces I worked on this year was a feature on AI safety auditors.",
       "summary": "H\nThe Verge\nOne of my favorite pieces I worked on this year was a feature on AI safety auditors.\nEven though I had pitched it months before the summer...",
       "content": "H\nThe Verge\nOne of my favorite pieces I worked on this year was a feature on AI safety auditors.\nEven though I had pitched it months before the summer of high-profile AI hacks, seeking to bring a semi-niche aspect of the AI industry into the public e... [912 chars]",
@@ -149,10 +269,10 @@
       "aiInsight": ""
     },
     {
-      "id": "news_1798306244102_2",
+      "id": "news_1798347541997_3",
       "title": "Movie review: ‘Artificial’ a stark warning about the rise, risk of AI",
       "summary": "To share the story of your loved one, you can submit an obituary using any of the following methods:\nEmail: Please include the information from our Ob...",
-      "content": "To share the story of your loved one, you can submit an obituary using any of the following methods:\nEmail: Please include the information from our Obituary Checklist (referenced below) to obits@pioneerpress.com.\nOnline: Use our Self-Service Portal f... [9311 chars]",
+      "content": "To share the story of your loved one, you can submit an obituary using any of the following methods:\nEmail: Please include the information from our Obituary Checklist (referenced below) to obits@pioneerpress.com.\nOnline: Use our Self-Service Portal f... [3657 chars]",
       "imageUrl": "https://www.twincities.com/wp-content/uploads/2026/12/STP-Z-ARTIFICIAL-01.jpg?w=3000&h=1688",
       "source": "St. Paul Pioneer Press",
       "publishedAt": "2026-12-25T13:40:09.000Z",
@@ -170,90 +290,6 @@
       "publishedAt": "2026-12-25T11:07:08.000Z",
       "category": "国外AI",
       "originalUrl": "https://www.tmtpost.com/8252822.html",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798175706351_f0eb522e",
-      "title": "AI 重构增长，老板请回答！20余位重磅嘉宾给出答案 | 2027节点增长大会",
-      "summary": "大会围绕“周期之问”“价值主张”“产业扎根”“未来趋势”“创业真相”五大篇章展开，层层递进，从穿越周期需要什么底层能力，到AI叠加全球化如何成就品牌高度，再到AI商业价值如何兑现、资本押注AI到底在投什么，直至年轻创业者如何落地、如何搭建体系，层层递进。",
-      "content": "大会围绕“周期之问”“价值主张”“产业扎根”“未来趋势”“创业真相”五大篇章展开，层层递进，从穿越周期需要什么底层能力，到AI叠加全球化如何成就品牌高度，再到AI商业价值如何兑现、资本押注AI到底在投什么，直至年轻创业者如何落地、如何搭建体系，层层递进。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-25T04:12:15.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8249428.html",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798175706867_75189010",
-      "title": "AI进车企车间什么能做，什么不能做？",
-      "summary": "AI进车企车间什么能做，什么不能做？",
-      "content": "AI进车间并不是一口气吃下整条研发链，而是先挑有据可查、有章可循的活儿，慢慢往前挪。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-25T03:15:24.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8252754.html",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798175722510_28219c48",
-      "title": "围棋世界冠军柯洁谈 AI 焦虑：技术能一日千里，生活还得一天天过",
-      "summary": "IT之家 12 月 25 日消息，@棋士柯洁 昨日（12 月 24 日）发布微博，分享了 AI 时代的一些思考，并称“时代可以一日千里，生活还得一天天过”。 在长微博中，柯洁表示，近期不少人因 AI 发展速度而焦虑，自己作为较早经历 AI 冲击的人，对此十分理解。",
-      "content": "IT之家 12 月 25 日消息，@棋士柯洁 昨日（12 月 24 日）发布微博，分享了 AI 时代的一些思考，并称“时代可以一日千里，生活还得一天天过”。 在长微博中，柯洁表示，近期不少人因 AI 发展速度而焦虑，自己作为较早经历 AI 冲击的人，对此十分理解。 柯洁回顾称，AlphaGo 出现后，职业棋手十几年甚至几十年积累的理论和经验，大部分在短时间内价值趋近于零，此后更重要的是学习和运用 AI 的能力。 但多年过去，围棋比赛并未因 AI 而更加精彩，技术天翻地覆，生产关系和分配关系却没有根本改变。 对于现阶段的 AI 发展，他给出几点建议： 减少长期消耗时间和精力的不平等关系，珍惜真实、平等的人际关系； 在留足储蓄的前提下，多为自己的快乐花钱； 不要把太多快乐留给未来，同时不要透支身体健康。 IT之家附上相关微博截图如下： 柯洁是中国围棋职业九段棋手，1997 年 8 月 2 日出生于浙江丽水，是中国围棋史上最年轻的八冠王。他于 2015 年 1 月夺得首个世界冠军，当时 17 岁。此后他拿下三星杯、梦百合杯、新奥杯等顶级赛事。",
-      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/6433b1d9-82c7-4ef8-aac9-f56c28ec017d.png?x-bce-process=image/format,f_auto",
-      "source": "IT之家",
-      "publishedAt": "2026-12-25T03:13:40.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.ithome.com/1/047/336.htm",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798175707360_fda23e43",
-      "title": "具身大脑之争，中联重科把模型装进挖掘机",
-      "summary": "快思考与机器人本体、物理场景绑定，仍需要结合硬件与实际工况开展针对性研发，这也是装备厂商研发人形机器人的价值所在。",
-      "content": "快思考与机器人本体、物理场景绑定，仍需要结合硬件与实际工况开展针对性研发，这也是装备厂商研发人形机器人的价值所在。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-25T02:49:59.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8249409.html",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798175708690_753f3166",
-      "title": "直接跑通 CUDA编译器！5大难题盲测国产Agent对标Anthropic真实工作能力，结果出乎意料",
-      "summary": "直接跑通 CUDA编译器！5大难题盲测国产Agent对标Anthropic真实工作能力，结果出乎意料",
-      "content": "一场 AI 生产力实测以及背后的思考。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-25T01:49:22.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.tmtpost.com/8248947.html",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798306242544_3",
-      "title": "OpenAI releases bizarre images created by AI bots that got married and had a 'daughter'",
-      "summary": "OpenAI released haunting images from a virtual wedding in which its artificial intelligence bots puckered up, exchanged vows and celebrated their unio...",
-      "content": "OpenAI released haunting images from a virtual wedding in which its artificial intelligence bots puckered up, exchanged vows and celebrated their unions in a fantasy world of their own making.\nThe surreal snapshots show bizarre scenes generated by 17... [3074 chars]",
-      "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-x4r18ab27-1798144561346.jpg?quality=75&strip=all&1798126619&w=1200",
-      "source": "New York Post",
-      "publishedAt": "2026-12-24T21:01:48.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://nypost.com/2026/12/24/business/openai-releases-bizarre-images-created-by-ai-bots-that-got-married-and-had-a-daughter/",
-      "aiInsight": ""
-    },
-    {
-      "id": "news_1798137006391_d6006a74",
-      "title": "刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
-      "summary": "刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现...",
-      "content": "刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-24T18:13:11.000Z",
-      "category": "国内AI",
-      "originalUrl": "https://www.infoq.cn/article/rWkOEexC2tmBTze1BQKB?utm_source=rss&utm_medium=article",
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     }
   ]
