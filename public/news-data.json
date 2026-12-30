@@ -1,20 +1,80 @@
 {
   "success": true,
-  "timestamp": "2026-12-29T19:48:01Z",
-  "total": 23,
+  "timestamp": "2026-12-30T05:40:56Z",
+  "total": 25,
   "source": "multi-api-grok-cleaned",
   "data": [
     {
-      "id": "news_1798573580993_70c40fec",
-      "title": "从问数到自建 Agent，出海企业正在把主动权还给业务一线",
-      "summary": "从问数到自建 Agent，出海企业正在把主动权还给业务一线",
-      "content": "从问数到自建 Agent，出海企业正在把主动权还给业务一线",
+      "id": "news_1798609169053_192309b2",
+      "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
+      "summary": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
+      "content": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
       "source": "InfoQ中文",
-      "publishedAt": "2026-12-29T16:11:28.000Z",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
       "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg?utm_source=rss&utm_medium=article",
+      "originalUrl": "https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh?utm_source=rss&utm_medium=article",
       "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798609170115_4ff2ee0a",
+      "title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+      "summary": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+      "content": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-30T11:04:22.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，国际AI巨头的技术突破引领着全球AI发展方向。从行业影响来看，这将影响全球AI产业格局和技术标准制定。未来趋势方面，未来国际AI竞争将更加激烈，技术创新速度将持续加快。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798609170904_6c9790ba",
+      "title": "昔日废弃数据，明日AI资产：2027年，企业如何重新规划数据与人才？",
+      "summary": "昔日废弃数据，明日AI资产：2027年，企业如何重新规划数据与人才？",
+      "content": "昔日废弃数据，明日AI资产：2027年，企业如何重新规划数据与人才？",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-30T11:00:59.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/jJ44jytQByUMHKpVbPk9?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798609174707_5eb07115",
+      "title": "用自研真武 810 练出世界最强音：阿里 Qwen-Audio-4-TTS 模型登顶权威 AI 榜单双第一",
+      "summary": "IT之家 12 月 30 日消息，阿里巴巴今天（12 月 30 日）发布新一代 Qwen-Audio-4 系列语音模型，涵盖实时交互（Live）、语音合成（TTS）和语音识别（ASR），部分后训练在阿里自研的平头哥真武 AI 芯片上完成。",
+      "content": "IT之家 12 月 30 日消息，阿里巴巴今天（12 月 30 日）发布新一代 Qwen-Audio-4 系列语音模型，涵盖实时交互（Live）、语音合成（TTS）和语音识别（ASR），部分后训练在阿里自研的平头哥真武 AI 芯片上完成。 费用方面，三款模型均已通过千问 AI 平台提供 API 服务，其中 Live 模型每分钟低至 0.18 元。 Qwen-Audio-4-Live 是原生全双工实时语音模型，可以“边听边说、边聊边办”，能根据上下文、语气和停顿，自主判断何时倾听、接话或介入。 在 FDB 全双工评测中，它超越 GPT-Live-1.2 和 SeedDuplex，在六项指标中拿下五项第一。它还支持用户随时通过语音补充、修改或取消任务，实现“言出码随”的语音编程。 Qwen-Audio-4-TTS 支持 138 种语言、24 种方言，并新增 7 种中英文口音。在 DRAMA-Eval 评测中，其中文字错误率为 2.16%，英文词错误率为 3.69%，均为参评模型最低。 在权威盲测榜单 Artificial Analysis 最新刷新的数据里，Qwen-Audio-4-TTS 拿下语音模型榜的语音合成（主要评估像不像人声）和声音复刻（主要评估像不像你）两项全球第一。IT之家附上相关截图如下： Qwen-Audio-4-TTS 登顶 Artificial Analysis 全球语音合成榜第一 Qwen-Audio-4-TTS 登顶 Artificial Analysis 全球声音复刻榜第一 Qwen-Audio-4-ASR 可识别 153 种语言，并能实时分离多位说话人。在 16 个重点语种上，其平均错误率较上代降低 42.2%。新模型还引入视觉上下文，可结合共享屏幕中的 PPT、文档，识别专业术语和产品型号。 上述 3 款模型部分后训练在平头哥真武 810 芯片上完成，单卡每小时可处理 465 万 token 和 60 小时语音。 真武 810 (官网产品名为真武 810E) 是阿里平头哥自研的训推一体 AI 芯片, 也是真武系列的第一代产品。它在 2026 年 1 月 29 日于平头哥官网上线, 整体性能对标英伟达 H20。",
+      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/bb7dadfe-25e9-43cb-b1d1-350a2a1e109f.jpg",
+      "source": "IT之家",
+      "publishedAt": "2026-12-30T04:20:19.000Z",
+      "category": "国内AI",
+      "originalUrl": "https://www.ithome.com/1/049/656.htm",
+      "aiInsight": "从技术发展角度看，ChatGPT技术的发展展示了大语言模型在自然语言理解和生成方面的突破性进展。从行业影响来看，这将推动AI在内容创作、客户服务、教育等多个行业的广泛应用。未来趋势方面，未来ChatGPT类产品将更加智能化，能够处理更复杂的多模态任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798609165358_05b32b3f",
+      "title": "原力灵机临界点签约共研，回应大模型冲击",
+      "summary": "12月29日的签约仪式后，两位创始人用30多分钟回答了同一个问题，通用大模型冲到面前之后，模型加灵巧手的组合还剩多少空间。",
+      "content": "12月29日的签约仪式后，两位创始人用30多分钟回答了同一个问题，通用大模型冲到面前之后，模型加灵巧手的组合还剩多少空间。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-30T03:56:26.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.tmtpost.com/8257564.html",
+      "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798609165593_e9837982",
+      "title": "都说AI抢了人类工作，为什么今年韩国出生了45年最多的小孩？",
+      "summary": "都说AI抢了人类工作，为什么今年韩国出生了45年最多的小孩？",
+      "content": "东亚出生率考试，多年垫底的国家，在2026年摘掉了倒数第一的帽子。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2026-12-30T02:47:38.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.tmtpost.com/8257014.html",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
       "id": "news_1798573587832_1d9c33c4",
@@ -29,6 +89,30 @@
       "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
+      "id": "news_1798609135326_0",
+      "title": "PlayStation tells players months later that it can train AI on their data",
+      "summary": "Sony has been emailing PlayStation users about a new privacy policy that lets it train AI on their personal data. The emails arrived around Christmas....",
+      "content": "Sony has been emailing PlayStation users about a new privacy policy that lets it train AI on their personal data. The emails arrived around Christmas. The policy took effect on 29 September, almost three months earlier.\nThe policy lists seven privacy... [2951 chars]",
+      "imageUrl": "https://media.thenextweb.com/2026/12/playstation-5-console-controller-button-icons-lamp.jpg",
+      "source": "TNW",
+      "publishedAt": "2026-12-29T13:53:11.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out",
+      "aiInsight": ""
+    },
+    {
+      "id": "news_1798609172389_4eb28b2c",
+      "title": "全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线",
+      "summary": "全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线",
+      "content": "全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-29T13:08:01.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/UdNAhSydKP6rOIIKSIFW?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
       "id": "news_1798573574799_e27dc8b3",
       "title": "智元姚卯青：没有人比我们更懂部署，规模化已成护城河",
       "summary": "技术叙事主导着2026年上半年整个具身智能行业，那时大家关心的还是技术路线的分歧和优劣：架构的创新、数据的优化、训练的投入、世界模型的引入等等。",
@@ -39,6 +123,18 @@
       "category": "国外AI",
       "originalUrl": "https://www.tmtpost.com/8255718.html",
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798609173175_995cbfb8",
+      "title": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI",
+      "summary": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI",
+      "content": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "InfoQ中文",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，国际AI巨头的技术突破引领着全球AI发展方向。从行业影响来看，这将影响全球AI产业格局和技术标准制定。未来趋势方面，未来国际AI竞争将更加激烈，技术创新速度将持续加快。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
       "id": "news_1798573575353_dc582606",
@@ -149,7 +245,7 @@
       "aiInsight": "从技术发展角度看，国际AI巨头的技术突破引领着全球AI发展方向。从行业影响来看，这将影响全球AI产业格局和技术标准制定。未来趋势方面，未来国际AI竞争将更加激烈，技术创新速度将持续加快。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1798573559028_0",
+      "id": "news_1798609135003_1",
       "title": "Agentic AI’s cybersecurity wake",
       "summary": "The July 2026 breach of Hugging Face by autonomous OpenAI agents may prove to be a defining moment in artificial intelligence security. While the inci...",
       "content": "The July 2026 breach of Hugging Face by autonomous OpenAI agents may prove to be a defining moment in artificial intelligence security. While the incident occurred during a controlled research evaluation, it demonstrated something federal technology ... [7251 chars]",
@@ -159,18 +255,6 @@
       "category": "科技新闻",
       "originalUrl": "https://www.europesays.com/3474695/",
       "aiInsight": ""
-    },
-    {
-      "id": "news_1798573585583_9fd39005",
-      "title": "2026企业级Agent实战案例精选",
-      "summary": "2026企业级Agent实战案例精选",
-      "content": "2026企业级Agent实战案例精选",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-28T17:26:04.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/minibook/QgKJ4BSEBdAldeNJlXoP?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
       "id": "news_1798495832332_f5146211",
@@ -219,66 +303,6 @@
       "category": "国外AI",
       "originalUrl": "https://www.tmtpost.com/8254939.html",
       "aiInsight": "从技术发展角度看，国际AI巨头的技术突破引领着全球AI发展方向。从行业影响来看，这将影响全球AI产业格局和技术标准制定。未来趋势方面，未来国际AI竞争将更加激烈，技术创新速度将持续加快。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798435869571_f2b007d1",
-      "title": "InfiX.ai创始人杨红霞：Scaling Law没有失效，枯竭的是互联网数据",
-      "summary": "InfiX.ai创始人杨红霞：Scaling Law没有失效，枯竭的是互联网数据",
-      "content": "大模型造不出知识，行业知识要靠“模型飞轮”流动起来。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-28T05:14:30.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8253975.html",
-      "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798435870135_c1cf2f70",
-      "title": "2027年，AI眼镜的牌桌上还能剩下几家？",
-      "summary": "2027年，AI眼镜的牌桌上还能剩下几家？",
-      "content": "如果说2025年是AI眼镜的入场年，那么2026年，行业已经开始进入一场更现实的竞争。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-28T02:51:58.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8254672.html",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798435871750_75a6486e",
-      "title": "硅谷精英：左手AI，右手玄学",
-      "summary": "硅谷精英：左手AI，右手玄学",
-      "content": "绕了一圈，那些掌握着最先进算力的人，又重新抬头望向了星空。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-28T01:54:54.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8254626.html",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798435872241_500560a9",
-      "title": "CES 2027前瞻：物理AI走到台前，机器人迎来商业化落地大考",
-      "summary": "CES 2027前瞻：物理AI走到台前，机器人迎来商业化落地大考",
-      "content": "CES 2027前瞻：物理AI走到台前，机器人迎来商业化落地大考",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-28T01:54:52.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8254671.html",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798573559050_1",
-      "title": "Guns, Gas Masks and Propane Tanks: Inside OpenAI Boss Sam Altman’s Alarming Doomsday Preparations",
-      "summary": "Guns, Gas Masks and Propane Tanks: Inside OpenAI Boss Sam Altman’s Alarming Doomsday Preparations by Ben Kew Dec. 27, 2026 7:20 pm...",
-      "content": "OpenAI CEO Sam Altman is pouring millions of dollars into a secluded California estate, suggesting the AI pioneer is preparing for a catastrophic event.\nA report published Sunday by The New York Times has renewed attention on Altman’s extensive survi... [1960 chars]",
-      "imageUrl": "https://www.thegatewaypundit.com/wp-content/uploads/2026/12/img_9376-1200x630.jpeg",
-      "source": "The Gateway Pundit",
-      "publishedAt": "2026-12-28T01:20:53.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.thegatewaypundit.com/2026/12/guns-gas-masks-propane-tanks-inside-openai-boss/",
-      "aiInsight": ""
     }
   ]
 }
