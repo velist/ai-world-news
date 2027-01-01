@@ -1,32 +1,92 @@
 {
   "success": true,
-  "timestamp": "2026-12-31T19:42:01Z",
-  "total": 22,
+  "timestamp": "2027-01-01T06:01:15Z",
+  "total": 21,
   "source": "multi-api-grok-cleaned",
   "data": [
     {
-      "id": "news_1798746010170_774d753b",
-      "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
-      "summary": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
-      "content": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+      "id": "news_1798783167827_c7e96c18",
+      "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "summary": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "content": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
       "source": "InfoQ中文",
-      "publishedAt": "2026-12-31T22:53:46.000Z",
+      "publishedAt": "2027-01-01T11:00:00.000Z",
       "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+      "originalUrl": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1798746011020_5cfe9f71",
-      "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
-      "summary": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
-      "content": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
+      "id": "news_1798783162824_a2737b1b",
+      "title": "12 Big Calls for 2027: The Great Repricing  -- A New Year’s Letter from Jany Hejuan Zhao, Founder & CEO of NextFin.AI",
+      "summary": "12 Big Calls for 2027: The Great Repricing -- A New Year’s Letter from Jany Hejuan Zhao, Founder & CEO of NextFin.AI...",
+      "content": "The world begins to reprice everything. Humanity is entering an era in which intelligence is getting cheaper while capital is getting more expensive. As AI takes on a larger share of the work of creating wealth, who gets to keep it? 12 calls for the year ahead.",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2027-01-01T05:24:13.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.tmtpost.com/8259994.html",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798783175585_a782a0a9",
+      "title": "两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息",
+      "summary": "IT之家 1 月 1 日消息，Anthropic 今日表示，该企业近期发现错误地向欺诈防控服务提供商 Sift 共享了一系列本无必要提供的用户信息，包括聊天标题、网页地址、位置。此类错误行为最早可追溯到 2024 年 6 月，距今约两年半。 Anthropic 表示其正为所有用户修复这一问题。",
+      "content": "IT之家 1 月 1 日消息，Anthropic 今日表示，该企业近期发现错误地向欺诈防控服务提供商 Sift 共享了一系列本无必要提供的用户信息，包括聊天标题、网页地址、位置。此类错误行为最早可追溯到 2024 年 6 月，距今约两年半。 Anthropic 表示其正为所有用户修复这一问题。用户需将 Claude 移动端应用程序更新至 1.260709 或更高版本；对于网页版或 Claude Desktop 用户，则应刷新所有标签页并重启 Claude Desktop。Sift 正迅速从其系统中删除相关数据。 此次事件涉及的聊天标题可由用户编辑。其多数情况下由 Claude 自动生成，也有可能直接来自提示词。Sift 承诺不会使用标题数据来训练模型。对于不同的 Claude 使用方式，受影响时间段各有不同。 共享的网页地址可能包括预填充提示词、搜索文本、过滤器、提示词开头等信息。 而如果移动端使用者授予 Claude 位置访问权限，Sift 可能已通过 2025 年 9 月至 2026 年 7 月期间发布的应用程序收集了用户设备位置。 相关阅读： 《Anthropic 工程负责人就 Claude 收集用户数据公开致歉，承诺加强隐私保护》",
+      "imageUrl": "https://img.ithome.com/newsuploadfiles/2027/1/b58d53b0-a997-4b73-baba-9376b6472b5f.jpg",
+      "source": "IT之家",
+      "publishedAt": "2027-01-01T05:17:07.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.ithome.com/1/050/742.htm",
+      "aiInsight": "从技术发展角度看，国际AI巨头的技术突破引领着全球AI发展方向。从行业影响来看，这将影响全球AI产业格局和技术标准制定。未来趋势方面，未来国际AI竞争将更加激烈，技术创新速度将持续加快。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798783175603_450d2b2f",
+      "title": "“最像人的机械手”：特斯拉第三代“擎天柱”机器人秀拧螺栓绝活，灵巧手部动作刷屏",
+      "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）旗下特斯拉公司于美国当地时间 2026 年 12 月 31 日发布视频，首次展示了第三代擎天柱（Optimus Gen 3）的首段实机演示视频，其拧螺栓的手部动作引发刷屏热议，被网友称为“最像人类的机械手”。",
+      "content": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）旗下特斯拉公司于美国当地时间 2026 年 12 月 31 日发布视频，首次展示了第三代擎天柱（Optimus Gen 3）的首段实机演示视频，其拧螺栓的手部动作引发刷屏热议，被网友称为“最像人类的机械手”。 在 2 月 39 秒的视频中，特斯拉演示了包括 1v1 踢足球、两台机器人协作抬三人座沙发、分拣杂货、入座 Cybercab 等动作，在视频末尾（约 2 分 26 秒）处，还演示了拧螺栓操作。IT之家附上相关演示如下： 网友 Sawyer Merritt 随后发布推文，表示：“特斯拉新款 Optimus Gen 3 机器人手部的“肌腱式”动作令人惊叹，是目前看到的最像人手的人形机器人手。” 相关阅读： 《特斯拉第三代“擎天柱”机器人年末王炸：全自主踢足球抬沙发，网友称“真实得像在骗人”》",
+      "imageUrl": "https://img.ithome.com/newsuploadfiles/2027/1/bd2e6c05-6e10-4beb-8045-b0e26aec29a5.png",
+      "source": "IT之家",
+      "publishedAt": "2027-01-01T04:57:46.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.ithome.com/1/050/738.htm",
+      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798783175623_a264d4b2",
+      "title": "马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰",
+      "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（1 月 1 日）在 X 平台发布推文，Grok 5 模型开发已进入高速路，几乎每天都在快速改进，并称目前已拥有一条“通往第一的清晰路径”。",
+      "content": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（1 月 1 日）在 X 平台发布推文，Grok 5 模型开发已进入高速路，几乎每天都在快速改进，并称目前已拥有一条“通往第一的清晰路径”。 IT之家今天报道，SpaceXSI 今天发布 Grok 5 测试版，定位为面向编程、工程和知识工作的新一代前沿模型，目前已经向部分企业团队开放 API 调用。 SpaceXSI 称，在针对 SpaceX 和特斯拉真实工程任务设计的基准测试中，Grok 5 的表现超过所有公开发布的前沿模型，让 SpaceX 跻身全球超级智能公司前三强。 在 Artificial Analysis 的智能指数中，Grok 5 获得 60 分，比 Grok 4.7 的 34 分提高 25 分，与谷歌 Gemini 4 Neon 的相应配置持平。 该机构称，这一成绩仅次于 Anthropic 和 OpenAI 的部分模型，提升主要体现在智能体知识工作、编程和科学推理方面。 Grok 5 是一款约 1.8 万亿参数的循环式 Transformer（Looped Transformer）模型，参数规模低于上一代 Grok 4.7 的 2.1 万亿。马斯克还透露，团队正在训练规模更大的 3.6 万亿参数循环模型，并称其各方面表现优于 1.8 万亿参数版本。",
+      "imageUrl": "https://img.ithome.com/newsuploadfiles/2027/1/ca1cf461-26c0-4885-8cfd-96b7704f8e85.jpg",
+      "source": "IT之家",
+      "publishedAt": "2027-01-01T04:02:43.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.ithome.com/1/050/731.htm",
+      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798783163285_4688cf79",
+      "title": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
+      "summary": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
+      "content": "22万卡狂飙11天，更大的还在路上。",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "source": "钛媒体",
+      "publishedAt": "2027-01-01T02:34:06.000Z",
+      "category": "科技新闻",
+      "originalUrl": "https://www.tmtpost.com/8259885.html",
+      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+    },
+    {
+      "id": "news_1798783169283_e7818d56",
+      "title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+      "summary": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+      "content": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
       "source": "InfoQ中文",
-      "publishedAt": "2026-12-31T19:18:24.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
+      "publishedAt": "2027-01-01T00:12:00.000Z",
+      "category": "国外AI",
+      "originalUrl": "https://www.infoq.cn/article/vNw7VdFXOToJl4x4F4GP?utm_source=rss&utm_medium=article",
+      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
       "id": "news_1798746011866_7f54cf54",
@@ -41,18 +101,6 @@
       "aiInsight": "从技术发展角度看，AI编程助手技术展现了代码理解、生成和优化的强大能力。从行业影响来看，这将显著提升软件开发效率，降低编程门槛。未来趋势方面，未来AI将更深度参与软件开发全流程，推动编程范式变革。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1798746012527_7539d3f7",
-      "title": "微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破",
-      "summary": "微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破",
-      "content": "微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-31T18:08:15.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/LWhIeowfm2E22L6jO2wg?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
       "id": "news_1798746006430_fa26b140",
       "title": "赵何娟：关于2027年的十二个重要判断｜钛媒体新年献词",
       "summary": "2027年，人类正在同时进入一个智慧越来越便宜、资本却越来越昂贵的时代。当人工智能开始大规模参与财富的创造，谁将最终拥有这些财富？这里是关于2027的12个重要判断。",
@@ -63,30 +111,6 @@
       "category": "国外AI",
       "originalUrl": "https://www.tmtpost.com/8259736.html",
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798746013198_d99f2cdb",
-      "title": "让 Agent 住进操作系统，龙蜥想清楚了两件事",
-      "summary": "让 Agent 住进操作系统，龙蜥想清楚了两件事",
-      "content": "让 Agent 住进操作系统，龙蜥想清楚了两件事",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-31T16:30:43.000Z",
-      "category": "科技新闻",
-      "originalUrl": "https://www.infoq.cn/article/CycgVyolmKc8Di5oaswI?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798746013852_d55efab9",
-      "title": "黑客已经用上Agent，企业还跑着20年前的代码？腾讯云专家谈AI时代的攻防失衡",
-      "summary": "黑客已经用上Agent，企业还跑着20年前的代码？腾讯云专家谈AI时代的攻防失衡",
-      "content": "黑客已经用上Agent，企业还跑着20年前的代码？腾讯云专家谈AI时代的攻防失衡",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "InfoQ中文",
-      "publishedAt": "2026-12-31T14:48:57.000Z",
-      "category": "国内AI",
-      "originalUrl": "https://www.infoq.cn/article/Mp45OWoI4KeVqE0EyLcg?utm_source=rss&utm_medium=article",
-      "aiInsight": "从技术发展角度看，智能机器人和Agent技术结合了AI决策、运动控制和环境感知能力。从行业影响来看，这将在制造业、服务业和家庭生活中创造新的应用场景。未来趋势方面，未来机器人将更加智能化、人性化，能够承担更复杂的任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
       "id": "news_1798695644980_d93396bf",
@@ -185,7 +209,7 @@
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     },
     {
-      "id": "news_1798746000341_0",
+      "id": "news_1798783152750_0",
       "title": "AI models have figured out how to drive real cars",
       "summary": "Community Guidelines\nWelcome to the New York Post Community!\nOur community is about connecting people through open and thoughtful conversations. We wa...",
       "content": "Community Guidelines\nWelcome to the New York Post Community!\nOur community is about connecting people through open and thoughtful conversations. We want our readers to share their views and exchange ideas in a safe space.\nIn order to do so, we've cre... [790 chars]",
@@ -230,42 +254,6 @@
       "publishedAt": "2026-12-30T13:22:24.000Z",
       "category": "国外AI",
       "originalUrl": "https://www.tmtpost.com/8258587.html",
-      "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798609174707_5eb07115",
-      "title": "用自研真武 810 练出世界最强音：阿里 Qwen-Audio-4-TTS 模型登顶权威 AI 榜单双第一",
-      "summary": "IT之家 12 月 30 日消息，阿里巴巴今天（12 月 30 日）发布新一代 Qwen-Audio-4 系列语音模型，涵盖实时交互（Live）、语音合成（TTS）和语音识别（ASR），部分后训练在阿里自研的平头哥真武 AI 芯片上完成。",
-      "content": "IT之家 12 月 30 日消息，阿里巴巴今天（12 月 30 日）发布新一代 Qwen-Audio-4 系列语音模型，涵盖实时交互（Live）、语音合成（TTS）和语音识别（ASR），部分后训练在阿里自研的平头哥真武 AI 芯片上完成。 费用方面，三款模型均已通过千问 AI 平台提供 API 服务，其中 Live 模型每分钟低至 0.18 元。 Qwen-Audio-4-Live 是原生全双工实时语音模型，可以“边听边说、边聊边办”，能根据上下文、语气和停顿，自主判断何时倾听、接话或介入。 在 FDB 全双工评测中，它超越 GPT-Live-1.2 和 SeedDuplex，在六项指标中拿下五项第一。它还支持用户随时通过语音补充、修改或取消任务，实现“言出码随”的语音编程。 Qwen-Audio-4-TTS 支持 138 种语言、24 种方言，并新增 7 种中英文口音。在 DRAMA-Eval 评测中，其中文字错误率为 2.16%，英文词错误率为 3.69%，均为参评模型最低。 在权威盲测榜单 Artificial Analysis 最新刷新的数据里，Qwen-Audio-4-TTS 拿下语音模型榜的语音合成（主要评估像不像人声）和声音复刻（主要评估像不像你）两项全球第一。IT之家附上相关截图如下： Qwen-Audio-4-TTS 登顶 Artificial Analysis 全球语音合成榜第一 Qwen-Audio-4-TTS 登顶 Artificial Analysis 全球声音复刻榜第一 Qwen-Audio-4-ASR 可识别 153 种语言，并能实时分离多位说话人。在 16 个重点语种上，其平均错误率较上代降低 42.2%。新模型还引入视觉上下文，可结合共享屏幕中的 PPT、文档，识别专业术语和产品型号。 上述 3 款模型部分后训练在平头哥真武 810 芯片上完成，单卡每小时可处理 465 万 token 和 60 小时语音。 真武 810 (官网产品名为真武 810E) 是阿里平头哥自研的训推一体 AI 芯片, 也是真武系列的第一代产品。它在 2026 年 1 月 29 日于平头哥官网上线, 整体性能对标英伟达 H20。",
-      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/bb7dadfe-25e9-43cb-b1d1-350a2a1e109f.jpg",
-      "source": "IT之家",
-      "publishedAt": "2026-12-30T04:20:19.000Z",
-      "category": "国内AI",
-      "originalUrl": "https://www.ithome.com/1/049/656.htm",
-      "aiInsight": "从技术发展角度看，ChatGPT技术的发展展示了大语言模型在自然语言理解和生成方面的突破性进展。从行业影响来看，这将推动AI在内容创作、客户服务、教育等多个行业的广泛应用。未来趋势方面，未来ChatGPT类产品将更加智能化，能够处理更复杂的多模态任务。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798609165358_05b32b3f",
-      "title": "原力灵机临界点签约共研，回应大模型冲击",
-      "summary": "12月29日的签约仪式后，两位创始人用30多分钟回答了同一个问题，通用大模型冲到面前之后，模型加灵巧手的组合还剩多少空间。",
-      "content": "12月29日的签约仪式后，两位创始人用30多分钟回答了同一个问题，通用大模型冲到面前之后，模型加灵巧手的组合还剩多少空间。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-30T03:56:26.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8257564.html",
-      "aiInsight": "从技术发展角度看，大语言模型技术的进步标志着AI理解和生成能力的显著提升。从行业影响来看，这对知识工作、创意产业和智能助手市场将产生深远影响。未来趋势方面，预计未来大模型将向更高效、更专业化的方向发展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
-    },
-    {
-      "id": "news_1798609165593_e9837982",
-      "title": "都说AI抢了人类工作，为什么今年韩国出生了45年最多的小孩？",
-      "summary": "都说AI抢了人类工作，为什么今年韩国出生了45年最多的小孩？",
-      "content": "东亚出生率考试，多年垫底的国家，在2026年摘掉了倒数第一的帽子。",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
-      "source": "钛媒体",
-      "publishedAt": "2026-12-30T02:47:38.000Z",
-      "category": "国外AI",
-      "originalUrl": "https://www.tmtpost.com/8257014.html",
       "aiInsight": "从技术发展角度看，该技术发展体现了AI在特定领域的应用创新。从行业影响来看，这将为相关行业带来新的机遇和挑战。未来趋势方面，未来AI技术将更加成熟，应用场景将不断扩展。这一发展对于推动AI技术进步和产业应用具有重要意义。"
     }
   ]
